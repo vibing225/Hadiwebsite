@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>À Propos - Hadiatou Kaba</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="stylesheet" href="css/animations.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <!-- Lotus icon favicon (Flaticon / Freepik) -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <noscript>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <link rel="stylesheet" href="css/style.css">
+      <link rel="stylesheet" href="css/animations.css">
+    </noscript>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="61493e33-c37a-418d-8317-effef8c1e0d4"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <!-- Mobile App Navigation -->
+    <nav class="app-navbar fixed-bottom d-lg-none">
+        <div class="app-nav-container">
+            <a class="nav-item" href="index.html">
+                <i class="fas fa-home nav-icon"></i>
+                <span class="nav-label">Accueil</span>
+            </a>
+            <a class="nav-item" href="actualites.html">
+                <i class="fas fa-newspaper nav-icon"></i>
+                <span class="nav-label">Actualités</span>
+            </a>
+            <a class="nav-item active" href="about.html">
+                <i class="fas fa-user nav-icon"></i>
+                <span class="nav-label">À Propos</span>
+            </a>
+            <a class="nav-item" href="contact.html">
+                <i class="fas fa-envelope nav-icon"></i>
+                <span class="nav-label">Contact</span>
+            </a>
+        </div>
+    </nav>
+    
+    <!-- Desktop Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top d-none d-lg-block">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Hadiatou Kaba</a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="actualites.html">Actualités</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="about.html">À Propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section hero-about">
+        <!-- To use a video background, place your video file in the 'videos' folder and name it 'hero-about.mp4' -->
+        <video autoplay muted loop playsinline preload="metadata" class="hero-video">
+            <source src="videos/hero-about.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-slide-down">À Propos de Moi</h1>
+            <blockquote class="hero-quote animate-slide-up">
+                " Crois en toi aujourd’hui, et tu inspireras le monde demain. "
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- My Story Section -->
+    <section class="story-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 animate-slide-up">Mon Histoire</h2>
+            
+            <div class="timeline">
+                <div class="timeline-item animate-fade-in">
+                    <div class="timeline-badge"></div>
+                    <div class="timeline-panel">
+                        <div class="timeline-heading">
+                            <h3>Enfance & Débuts</h3>
+                            <p class="text-muted">Années formatrices</p>
+                        </div>
+                        <div class="timeline-body">
+                            <p>
+                                Née et élevée à Conakry, mon enfance a été bercée par le respect
+                                des valeurs familiales. Ces premières années ont forgé mon caractère et ma passion 
+                                pour l'engagement communautaire.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item animate-fade-in delay-1">
+                    <div class="timeline-badge"></div>
+                    <div class="timeline-panel">
+                        <div class="timeline-heading">
+                            <h3>Études à Kofi Annan</h3>
+                            <p class="text-muted">2024 - Aujourd'hui</p>
+                        </div>
+                        <div class="timeline-body">
+                            <p>
+                                Mon parcours académique à l'Université Kofi Annan a été une révélation. La rigueur 
+                                intellectuelle et les valeurs humanistes de cet établissement m'ont permis de 
+                                développer mes compétences en communication tout en nourrissant mes aspirations.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item animate-fade-in delay-2">
+                    <div class="timeline-badge"></div>
+                    <div class="timeline-panel">
+                        <div class="timeline-heading">
+                            <h3>Élection Miss Kofi Annan</h3>
+                            <p class="text-muted"> 2025</p>
+                        </div>
+                        <div class="timeline-body">
+                            <p>
+                                Le couronnement en tant que Miss Kofi Annan 2025 a marqué un tournant décisif dans mon engagement à inspirer et soutenir ma communauté. 
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item animate-fade-in delay-3">
+                    <div class="timeline-badge"></div>
+                    <div class="timeline-panel">
+                        <div class="timeline-heading">
+                            <h3>Ambassadrice Aramex</h3>
+                            <p class="text-muted"> 2025</p>
+                        </div>
+                        <div class="timeline-body">
+                            <p>
+                                Ma collaboration avec l'agence internationale Aramex représente une opportunité 
+                                unique de promouvoir des valeurs de connectivité, d'innovation et de responsabilité 
+                                sociale à une échelle mondiale.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item animate-fade-in delay-4">
+                    <div class="timeline-badge"></div>
+                    <div class="timeline-panel">
+                        <div class="timeline-heading">
+                            <h3>Projets Futurs</h3>
+                            <p class="text-muted">2025 et au-delà</p>
+                        </div>
+                        <div class="timeline-body">
+                            <p>
+                                Mon engagement ne fait que commencer. Je souhaite continuer à utiliser ma plateforme 
+                                pour défendre  la santé mentale des jeunes filles, promouvoir la culture guinéenne et 
+                                contribuer à des initiatives de développement durable.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Values Section -->
+    <section class="values-section py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 animate-slide-up">Mes Valeurs</h2>
+            <div class="row">
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="value-card card text-center h-100 animate-fade-in delay-1">
+                        <div class="card-body">
+                            <div class="value-icon mb-3">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h3 class="card-title">Éducation</h3>
+                            <p class="card-text">
+                                Conviction que l'éducation est le pilier fondamental du développement personnel 
+                                et collectif.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="value-card card text-center h-100 animate-fade-in delay-2">
+                        <div class="card-body">
+                            <div class="value-icon mb-3">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <h3 class="card-title">Communication</h3>
+                            <p class="card-text">
+                                Puissance du dialogue et de l'expression pour créer des ponts entre les cultures 
+                                et les générations.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="value-card card text-center h-100 animate-fade-in delay-3">
+                        <div class="card-body">
+                            <div class="value-icon mb-3">
+                                <i class="fas fa-hands-helping"></i>
+                            </div>
+                            <h3 class="card-title">Engagement</h3>
+                            <p class="card-text">
+                                Responsabilité de contribuer activement au bien-être de ma communauté et de 
+                                la société.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="value-card card text-center h-100 animate-fade-in delay-4">
+                        <div class="card-body">
+                            <div class="value-icon mb-3">
+                                <i class="fas fa-medal"></i>
+                            </div>
+                            <h3 class="card-title">Excellence</h3>
+                            <p class="card-text">
+                                Recherche constante de la perfection dans toutes mes actions et initiatives.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Passions Section -->
+    <section class="passions-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 animate-slide-up">Mes Passions</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="passion-card card animate-fade-in delay-1">
+                        <img src="images/mespassionsmode.jpeg" class="card-img" alt="Mode">
+                        <div class="card-img-overlay d-flex align-items-end">
+                            <div class="passion-content">
+                                <h3 class="card-title">Mode</h3>
+                                <p class="card-text">Expression artistique et culturelle à travers les textiles traditionnels.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="passion-card card animate-fade-in delay-2">
+                        <img src="images/mespassionsphoto.jpeg" class="card-img" alt="Photographie">
+                        <div class="card-img-overlay d-flex align-items-end">
+                            <div class="passion-content">
+                                <h3 class="card-title">Photographie</h3>
+                                <p class="card-text">Capturer des moments précieux et transmettre des émotions authentiques.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="passion-card card animate-fade-in delay-3">
+                        <img src="images/mespassionscommunic.jpeg" class="card-img" alt="Communication">
+                        <div class="card-img-overlay d-flex align-items-end">
+                            <div class="passion-content">
+                                <h3 class="card-title">Communication</h3>
+                                <p class="card-text">Utiliser les médias pour véhiculer des messages positifs et inspirants.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Social Section -->
+    <section class="contact-section py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <h2 class="section-title animate-slide-up">Contactez-moi</h2>
+                    <form class="contact-form animate-fade-in">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Nom complet</label>
+                            <input type="text" class="form-control" id="name" placeholder="Votre nom">
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Adresse email</label>
+                            <input type="email" class="form-control" id="email" placeholder="votre@email.com">
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="5" placeholder="Votre message..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                    </form>
+                </div>
+               
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personal Gallery Section -->
+    <section class="personal-gallery-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 animate-slide-up">Galerie Personnelle</h2>
+            <div class="gallery-carousel">
+                <div id="personalGallery" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#personalGallery" data-bs-slide-to="0" class="active"></button>
+                        <button type="button" data-bs-target="#personalGallery" data-bs-slide-to="1"></button>
+                        <button type="button" data-bs-target="#personalGallery" data-bs-slide-to="2"></button>
+                        <button type="button" data-bs-target="#personalGallery" data-bs-slide-to="3"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="images/personal1.jpg" class="d-block w-100" alt="Photo 1">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/personal2.jpg" class="d-block w-100" alt="Photo 2">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/personal3.jpg" class="d-block w-100" alt="Photo 3">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/personal4.jpg" class="d-block w-100" alt="Photo 4">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#personalGallery" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#personalGallery" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>Hadiatou Kaba</h5>
+                    <p>Ambassadrice Aramex et étudiante en Communication à l'Université Kofi Annan</p>
+                    <p><i class="fas fa-envelope me-2"></i>hadiatoukaba2006@icloud.com</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Liens Rapides</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="actualites.html">Actualités</a></li>
+                        <li><a href="about.html">À Propos</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Restons Connectés</h5>
+                    <div class="social-links">
+                        <a href="https://www.tiktok.com/@misshadiatoukaba?_r=1&_t=ZS-96WJGdcInzO" class="social-btn me-2" target="_blank">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="https://www.facebook.com/share/1LDuza3SRv/?mibextid=wwXIfr" class="social-btn me-2" target="_blank">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/k.hvdivv_?igsh=ajZ6YWtuN2E0a2U%3D&utm_source=qr" class="social-btn" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2026 Hadiatou Kaba. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/video-background.js"></script>
+    <script>
+      // Register service worker
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then(registration => {
+              console.log('SW registered: ', registration);
+            })
+            .catch(registrationError => {
+              console.log('SW registration failed: ', registrationError);
+            });
+        });
+      }
+    </script>
+</body>
+</html>

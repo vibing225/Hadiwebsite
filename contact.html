@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Contact - Hadiatou Kaba</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="stylesheet" href="css/animations.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <!-- Lotus icon favicon (Flaticon / Freepik) -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <noscript>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <link rel="stylesheet" href="css/style.css">
+      <link rel="stylesheet" href="css/animations.css">
+    </noscript>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="61493e33-c37a-418d-8317-effef8c1e0d4"></script>
+</head>
+<body>
+    <style>
+      .send-loader-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.45);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        z-index: 2000;
+      }
+      .send-loader-overlay.active {
+        display: flex;
+      }
+      .send-loader-card {
+        background: #fff;
+        border-radius: 16px;
+        padding: 22px 26px;
+        min-width: 280px;
+        max-width: 90vw;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      }
+      .send-loader-spinner {
+        width: 46px;
+        height: 46px;
+        border: 4px solid rgba(233, 30, 99, 0.2);
+        border-top-color: #e91e63;
+        border-radius: 50%;
+        margin: 0 auto 12px;
+        animation: spinLoader 0.8s linear infinite;
+      }
+      .send-loader-text {
+        margin: 0;
+        font-weight: 600;
+        color: #333;
+      }
+      @keyframes spinLoader {
+        to { transform: rotate(360deg); }
+      }
+    </style>
+
+    <div id="send-loader" class="send-loader-overlay" aria-hidden="true">
+      <div class="send-loader-card">
+        <div class="send-loader-spinner"></div>
+        <p class="send-loader-text">Envoi en cours...</p>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <!-- Mobile App Navigation -->
+    <nav class="app-navbar fixed-bottom d-lg-none">
+        <div class="app-nav-container">
+            <a class="nav-item" href="index.html">
+                <i class="fas fa-home nav-icon"></i>
+                <span class="nav-label">Accueil</span>
+            </a>
+            <a class="nav-item" href="actualites.html">
+                <i class="fas fa-newspaper nav-icon"></i>
+                <span class="nav-label">Actualités</span>
+            </a>
+            <a class="nav-item" href="mon-histoire.html">
+                <i class="fas fa-book-open nav-icon"></i>
+                <span class="nav-label">Mon Histoire</span>
+            </a>
+            <a class="nav-item active" href="contact.html">
+                <i class="fas fa-envelope nav-icon"></i>
+                <span class="nav-label">Contact</span>
+            </a>
+        </div>
+    </nav>
+    
+    <!-- Desktop Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top d-none d-lg-block">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Hadiatou Kaba</a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="actualites.html">Actualités</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="mon-histoire.html">Mon Histoire</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section hero-contact">
+        <!-- To use a video background, place your video file in the 'videos' folder and name it 'hero-contact.mp4' -->
+        <video autoplay muted loop playsinline preload="metadata" class="hero-video">
+            <source src="videos/latest-video1.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-slide-down">Contactez-moi</h1>
+            <blockquote class="hero-quote animate-slide-up">
+                "N'hésitez pas à me contacter pour toute question ou collaboration."
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section py-5">
+        <div class="container">
+            <!-- Form Type Selector -->
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="section-title animate-slide-up">Contactez-moi</h2>
+                    <p class="text-muted mb-4">Choisissez le type de contact qui vous convient</p>
+                    <div class="contact-type-selector d-flex justify-content-center gap-3 flex-wrap">
+                        <button class="btn btn-lg btn-pink active" id="btn-general" onclick="showForm('general')">
+                            <i class="fas fa-envelope me-2"></i>Message Général
+                        </button>
+                        <button class="btn btn-lg btn-outline-pink" id="btn-partnership" onclick="showForm('partnership')">
+                            <i class="fas fa-handshake me-2"></i>Proposition de Partenariat
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-7 mb-5 mb-lg-0">
+                    <div id="form-feedback" class="alert d-none" role="alert"></div>
+
+                    <!-- General Contact Form -->
+                    <form id="general-form" class="contact-form animate-fade-in" data-type="general">
+                        <div class="card border-0 shadow-lg">
+                            <div class="card-header bg-pink text-white py-3">
+                                <h3 class="mb-0"><i class="fas fa-envelope me-2"></i>Envoyez-moi un message</h3>
+                                <small class="opacity-75">Pour remerciements, encouragements ou tout autre message</small>
+                            </div>
+                            <div class="card-body p-4">
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="general-firstname" class="form-label">Prénom *</label>
+                                        <input type="text" class="form-control" id="general-firstname" name="first_name" placeholder="Votre prénom" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="general-lastname" class="form-label">Nom *</label>
+                                        <input type="text" class="form-control" id="general-lastname" name="last_name" placeholder="Votre nom" required>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="general-email" class="form-label">Adresse email *</label>
+                                    <input type="email" class="form-control" id="general-email" name="email" placeholder="votre@email.com" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="general-phone" class="form-label">Téléphone</label>
+                                    <input type="tel" class="form-control" id="general-phone" name="phone" placeholder="+224 XX XXX XX XX">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="general-subject" class="form-label">Sujet *</label>
+                                    <select class="form-select" id="general-subject" name="subject" required>
+                                        <option value="">Sélectionnez un sujet</option>
+                                        <option value="Remerciement">Remerciement</option>
+                                        <option value="Encouragement">Encouragement</option>
+                                        <option value="Soutien">Message de soutien</option>
+                                        <option value="Question">Question</option>
+                                        <option value="Autre">Autre</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="general-message" class="form-label">Votre message *</label>
+                                    <textarea class="form-control" id="general-message" name="message" rows="5" placeholder="Écrivez votre message ici..." required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-pink btn-lg w-100">
+                                    <i class="fas fa-paper-plane me-2"></i>Envoyer le message
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+
+                    <!-- Partnership Form -->
+                    <form id="partnership-form" class="contact-form animate-fade-in d-none" data-type="partnership">
+                        <div class="card border-0 shadow-lg">
+                            <div class="card-header bg-gold text-white py-3">
+                                <h3 class="mb-0"><i class="fas fa-handshake me-2"></i>Proposition de Partenariat</h3>
+                                <small class="opacity-75">Pour collaborations professionnelles et partenariats</small>
+                            </div>
+                            <div class="card-body p-4">
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="partnership-firstname" class="form-label">Prénom *</label>
+                                        <input type="text" class="form-control" id="partnership-firstname" name="first_name" placeholder="Votre prénom" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="partnership-lastname" class="form-label">Nom *</label>
+                                        <input type="text" class="form-control" id="partnership-lastname" name="last_name" placeholder="Votre nom" required>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="partnership-email" class="form-label">Adresse email professionnelle *</label>
+                                    <input type="email" class="form-control" id="partnership-email" name="email" placeholder="votre@entreprise.com" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="partnership-phone" class="form-label">Téléphone *</label>
+                                    <input type="tel" class="form-control" id="partnership-phone" name="phone" placeholder="+224 XX XXX XX XX" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="partnership-company" class="form-label">Nom de l'entreprise *</label>
+                                    <input type="text" class="form-control" id="partnership-company" name="company_name" placeholder="Nom de votre entreprise" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="partnership-website" class="form-label">Site web de l'entreprise</label>
+                                    <input type="url" class="form-control" id="partnership-website" name="company_website" placeholder="https://www.votreentreprise.com">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="partnership-type" class="form-label">Type de partenariat *</label>
+                                    <select class="form-select" id="partnership-type" name="partnership_type" required>
+                                        <option value="">Sélectionnez le type</option>
+                                        <option value="Sponsoring">Sponsoring</option>
+                                        <option value="Collaboration">Collaboration</option>
+                                        <option value="Événementiel">Événementiel</option>
+                                        <option value="Média/Communication">Média/Communication</option>
+                                        <option value="Mode/Beauté">Mode/Beauté</option>
+                                        <option value="Autre">Autre</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="partnership-budget" class="form-label">Budget estimé</label>
+                                    <select class="form-select" id="partnership-budget" name="budget_range">
+                                        <option value="">Sélectionnez une fourchette</option>
+                                        <option value="Moins de 500 000 GNF">Moins de 500 000 GNF</option>
+                                        <option value="500 000 - 1 000 000 GNF">500 000 - 1 000 000 GNF</option>
+                                        <option value="1 000 000 - 5 000 000 GNF">1 000 000 - 5 000 000 GNF</option>
+                                        <option value="Plus de 5 000 000 GNF">Plus de 5 000 000 GNF</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="partnership-message" class="form-label">Description de la proposition *</label>
+                                    <textarea class="form-control" id="partnership-message" name="message" rows="5" placeholder="Décrivez votre proposition de partenariat en détail..." required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-gold btn-lg w-100">
+                                    <i class="fas fa-paper-plane me-2"></i>Envoyer la proposition
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                
+                <div class="col-lg-5">
+                    <!-- Social Media Section with Followers -->
+                    <div class="social-section card border-0 shadow-lg mb-4">
+                        <div class="card-header bg-pink text-white py-3">
+                            <h3 class="mb-0"><i class="fas fa-heart me-2"></i>Suivez-moi</h3>
+                        </div>
+                        <div class="card-body p-4">
+                            <p class="text-muted mb-4">Rejoignez ma communauté et suivez mon aventure !</p>
+                            
+                            <div class="social-stats">
+                                <a href="https://www.tiktok.com/@miss_kofi_2025" target="_blank" class="social-stat-item d-flex align-items-center p-3 mb-3 rounded shadow-sm" style="background: linear-gradient(135deg, #ff0050 0%, #ff5c8d 100%);">
+                                    <div class="social-icon me-3">
+                                        <i class="fab fa-tiktok fa-2x text-white"></i>
+                                    </div>
+                                    <div class="flex-grow-1 text-white">
+                                        <h5 class="mb-0 fw-bold">TikTok</h5>
+                                        <small class="opacity-75">@miss_kofi_2025</small>
+                                    </div>
+                                    <div class="text-end text-white">
+                                        <span class="d-block fw-bold fs-4" id="tiktok-followers">...</span>
+                                        <small class="opacity-75">followers</small>
+                                    </div>
+                                </a>
+                                
+                                <a href="#" target="_blank" class="social-stat-item d-flex align-items-center p-3 mb-3 rounded shadow-sm" style="background: linear-gradient(135deg, #833ab4 0%, #fd1d1d 50%, #fcb045 100%);">
+                                    <div class="social-icon me-3">
+                                        <i class="fab fa-instagram fa-2x text-white"></i>
+                                    </div>
+                                    <div class="flex-grow-1 text-white">
+                                        <h5 class="mb-0 fw-bold">Instagram</h5>
+                                        <small class="opacity-75">@hadiatou.kaba</small>
+                                    </div>
+                                    <div class="text-end text-white">
+                                        <span class="d-block fw-bold fs-4" id="instagram-followers">...</span>
+                                        <small class="opacity-75">followers</small>
+                                    </div>
+                                </a>
+                                
+                                <a href="#" target="_blank" class="social-stat-item d-flex align-items-center p-3 rounded shadow-sm" style="background: linear-gradient(135deg, #1877f2 0%, #4193f7 100%);">
+                                    <div class="social-icon me-3">
+                                        <i class="fab fa-facebook fa-2x text-white"></i>
+                                    </div>
+                                    <div class="flex-grow-1 text-white">
+                                        <h5 class="mb-0 fw-bold">Facebook</h5>
+                                        <small class="opacity-75">Hadiatou Kaba</small>
+                                    </div>
+                                    <div class="text-end text-white">
+                                        <span class="d-block fw-bold fs-4" id="facebook-followers">...</span>
+                                        <small class="opacity-75">followers</small>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                   
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>Hadiatou Kaba</h5>
+                    <p>Ambassadrice Aramex et étudiante en Communication à l'Université Kofi Annan</p>
+                    <p><i class="fas fa-envelope me-2"></i>hadiatoukaba2006@icloud.com</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Liens Rapides</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="actualites.html">Actualités</a></li>
+                        <li><a href="mon-histoire.html">Mon Histoire</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Restons Connectés</h5>
+                    <div class="social-links">
+                        <a href="https://www.tiktok.com/@misshadiatoukaba?_r=1&_t=ZS-96WJGdcInzO" class="social-btn me-2" target="_blank">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="https://www.facebook.com/share/1LDuza3SRv/?mibextid=wwXIfr" class="social-btn me-2" target="_blank">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/k.hvdivv_?igsh=ajZ6YWtuN2E0a2U%3D&utm_source=qr" class="social-btn" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2026 Hadiatou Kaba. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/video-background.js"></script>
+    <script>
+      // Register service worker
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then(registration => {
+              console.log('SW registered: ', registration);
+            })
+            .catch(registrationError => {
+              console.log('SW registration failed: ', registrationError);
+            });
+        });
+      }
+      
+      // Contact form submission handling
+      function showForm(type) {
+        const generalForm = document.getElementById('general-form');
+        const partnershipForm = document.getElementById('partnership-form');
+        const btnGeneral = document.getElementById('btn-general');
+        const btnPartnership = document.getElementById('btn-partnership');
+        
+        if (type === 'general') {
+          generalForm.classList.remove('d-none');
+          partnershipForm.classList.add('d-none');
+          btnGeneral.classList.add('btn-pink', 'active');
+          btnGeneral.classList.remove('btn-outline-pink');
+          btnPartnership.classList.add('btn-outline-pink');
+          btnPartnership.classList.remove('btn-pink', 'active');
+        } else {
+          generalForm.classList.add('d-none');
+          partnershipForm.classList.remove('d-none');
+          btnPartnership.classList.add('btn-pink', 'active');
+          btnPartnership.classList.remove('btn-outline-pink');
+          btnGeneral.classList.add('btn-outline-pink');
+          btnGeneral.classList.remove('btn-pink', 'active');
+        }
+      }
+
+      // Load social media follower counts
+      async function loadSocialStats() {
+        try {
+          // Add cache-busting parameter to get fresh data
+          const response = await fetch('api/social_stats.php?t=' + Date.now());
+          const stats = await response.json();
+          
+          console.log('Social stats loaded:', stats); // Debug logging
+          
+          if (stats.success) {
+            document.getElementById('tiktok-followers').textContent = formatNumber(stats.data.tiktok);
+            document.getElementById('instagram-followers').textContent = formatNumber(stats.data.instagram);
+            document.getElementById('facebook-followers').textContent = formatNumber(stats.data.facebook);
+          }
+        } catch (error) {
+          console.error('Error loading social stats:', error);
+        }
+      }
+
+      // Format large numbers (e.g., 1500 -> 1.5K)
+      function formatNumber(num) {
+        if (!num || num === '...') return '...';
+        const n = parseInt(num);
+        if (n >= 1000000) return (n / 1000000).toFixed(1) + 'M';
+        if (n >= 1000) return (n / 1000).toFixed(1) + 'K';
+        return n.toString();
+      }
+
+      // Load social stats on page load
+      document.addEventListener('DOMContentLoaded', loadSocialStats);
+
+      function setFeedback(message, type) {
+        const feedback = document.getElementById('form-feedback');
+        feedback.className = 'alert';
+        feedback.classList.add(type === 'success' ? 'alert-success' : 'alert-danger');
+        feedback.textContent = message;
+        feedback.classList.remove('d-none');
+        feedback.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+
+      function showLoader() {
+        const loader = document.getElementById('send-loader');
+        loader.classList.add('active');
+        loader.setAttribute('aria-hidden', 'false');
+      }
+
+      function hideLoader() {
+        const loader = document.getElementById('send-loader');
+        loader.classList.remove('active');
+        loader.setAttribute('aria-hidden', 'true');
+      }
+
+      function wait(ms) {
+        return new Promise(resolve => setTimeout(resolve, ms));
+      }
+
+      // Handle form submissions
+      document.querySelectorAll('.contact-form').forEach(form => {
+        form.addEventListener('submit', async function(e) {
+          e.preventDefault();
+          
+          const formType = this.getAttribute('data-type');
+          const formData = new FormData(this);
+          formData.append('type', formType);
+          showLoader();
+          
+          try {
+            const response = await fetch('api/contact_submit.php', {
+              method: 'POST',
+              body: formData
+            });
+            
+            const result = await response.json();
+            await wait(2200);
+            hideLoader();
+            
+            if (result.success) {
+              setFeedback('Votre message a bien ete envoye. Merci ! Nous vous repondrons tres bientot.', 'success');
+              this.reset();
+            } else {
+              setFeedback('Une erreur est survenue: ' + result.message, 'error');
+            }
+          } catch (error) {
+            console.error('Error:', error);
+            await wait(2200);
+            hideLoader();
+            setFeedback('Une erreur s\'est produite lors de l\'envoi. Veuillez reessayer.', 'error');
+          }
+        });
+      });
+    </script>
+</body>
+</html>

@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Actualités - Hadiatou Kaba</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="stylesheet" href="css/animations.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <!-- Lotus icon favicon (Flaticon / Freepik) -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <noscript>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <link rel="stylesheet" href="css/style.css">
+      <link rel="stylesheet" href="css/animations.css">
+    </noscript>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="61493e33-c37a-418d-8317-effef8c1e0d4"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <!-- Mobile App Navigation -->
+    <nav class="app-navbar fixed-bottom d-lg-none">
+        <div class="app-nav-container">
+            <a class="nav-item" href="index.html">
+                <i class="fas fa-home nav-icon"></i>
+                <span class="nav-label">Accueil</span>
+            </a>
+            <a class="nav-item active" href="actualites.html">
+                <i class="fas fa-newspaper nav-icon"></i>
+                <span class="nav-label">Actualités</span>
+            </a>
+            <a class="nav-item" href="mon-histoire.html">
+                <i class="fas fa-book-open nav-icon"></i>
+                <span class="nav-label">Mon Histoire</span>
+            </a>
+            <a class="nav-item" href="contact.html">
+                <i class="fas fa-envelope nav-icon"></i>
+                <span class="nav-label">Contact</span>
+            </a>
+        </div>
+    </nav>
+    
+    <!-- Desktop Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top d-none d-lg-block">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Hadiatou Kaba</a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="actualites.html">Actualités</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="mon-histoire.html">Mon Histoire</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section hero-magazine">
+        <!-- To use a video background, place your video file in the 'videos' folder and name it 'hero-magazine.mp4' -->
+        <video autoplay muted loop playsinline preload="metadata" class="hero-video">
+            <source src="videos/hero-magazine.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-slide-down">Actualités</h1>
+            <p class="hero-subtitle animate-slide-up">Restez informé de mes dernières nouvelles, événements et activités</p>
+        </div>
+    </section>
+
+   <!-- Dynamic Posts Section -->
+   <section class="posts-section py-5">
+    <div class="container">
+        <h2 class="section-title text-center mb-5 animate-slide-up">Dernières Actualités</h2>
+        <div class="row" id="dynamic-posts-container"></div>
+    </div>
+   </section>
+
+    <!-- Gallery Carousel Section -->
+    <section class="gallery-section py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 animate-slide-up">Galerie Photos</h2>
+            
+            <div id="galleryCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#galleryCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                </div>
+                
+                <div class="carousel-inner rounded">
+                    <div class="carousel-item active">
+                        <img src="images/gallery1.jpg" class="d-block w-100" alt="Galerie 1">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Événement spécial</h5>
+                            <p>Moments précieux partagés lors d'événements importants</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/gallery2.jpg" class="d-block w-100" alt="Galerie 2">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Behind the Scenes</h5>
+                            <p>Coulisses de mes réalisations et projets</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/gallery3.jpg" class="d-block w-100" alt="Galerie 3">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Moments de Vie</h5>
+                            <p>Vie quotidienne et expériences personnelles</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/gallery4.jpg" class="d-block w-100" alt="Galerie 4">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Partenariats</h5>
+                            <p>Collaborations et événements professionnels</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="carousel-control-prev" type="button" data-bs-target="#galleryCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#galleryCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="partners-section py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 animate-slide-up">Mes Partenaires</h2>
+            
+            <div class="partners-slider-wrapper">
+                <div class="partners-slider" id="partners-slider">
+                    <!-- Partners will be loaded dynamically -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="section-title mb-4">Restez informé</h2>
+                    <p class="lead">Abonnez-vous à notre newsletter pour recevoir nos dernières actualités directement dans votre boîte mail.</p>
+                    <form class="newsletter-form d-flex flex-column flex-md-row gap-3 justify-content-center">
+                        <input type="email" class="form-control" placeholder="Votre adresse email" required>
+                        <button type="submit" class="btn btn-pink">S'abonner</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>Hadiatou Kaba</h5>
+                    <p>Ambassadrice Aramex et étudiante en Communication à l'Université Kofi Annan</p>
+                    <p><i class="fas fa-envelope me-2"></i>hadiatoukaba2006@icloud.com</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Liens Rapides</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="actualites.html">Actualités</a></li>
+                        <li><a href="mon-histoire.html">Mon Histoire</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Restons Connectés</h5>
+                    <div class="social-links">
+                        <a href="https://www.tiktok.com/@misshadiatoukaba?_r=1&_t=ZS-96WJGdcInzO" class="social-btn me-2" target="_blank">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="https://www.facebook.com/share/1LDuza3SRv/?mibextid=wwXIfr" class="social-btn me-2" target="_blank">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/k.hvdivv_?igsh=ajZ6YWtuN2E0a2U%3D&utm_source=qr" class="social-btn" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2026 Hadiatou Kaba. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Dynamic Posts Script -->
+    <script src="js/dynamic-posts.js"></script>
+    
+    <!-- Partners Loading -->
+    <script>
+      function loadPartners() {
+        const sliderContainer = document.getElementById('partners-slider');
+        
+        if (!sliderContainer) {
+          console.error('[Partners] Slider container not found');
+          return;
+        }
+        
+        const apiUrl = '/Miss/api/partners.php';
+        
+        fetch(apiUrl)
+          .then(response => response.json())
+          .then(data => {
+            if (data.success && data.data && data.data.length > 0) {
+              let partnerHTML = '';
+              data.data.forEach((partner) => {
+                const logo = partner.logo_url || partner.logo;
+                partnerHTML += `
+                  <div class="partner-item">
+                    <div class="partner-content">
+                      <img src="${logo}" alt="${partner.name}" class="partner-logo">
+                      <div class="partner-name">${partner.name}</div>
+                    </div>
+                  </div>
+                `;
+              });
+              
+              const fullHTML = partnerHTML + partnerHTML + partnerHTML;
+              sliderContainer.innerHTML = fullHTML;
+              
+              const animationDuration = (data.data.length * 5) + 's';
+              sliderContainer.style.setProperty('--animation-duration', animationDuration);
+              
+              console.log('[Partners] Loaded successfully:', data.data.length);
+            }
+          })
+          .catch(error => console.error('[Partners] Error:', error));
+      }
+      
+      // Load partners when DOM is ready
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', loadPartners);
+      } else {
+        loadPartners();
+      }
+      
+      // Also try immediately
+      loadPartners();
+    </script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/video-background.js"></script>
+    <script>
+      // Register service worker
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then(registration => {
+              console.log('SW registered: ', registration);
+            })
+            .catch(registrationError => {
+              console.log('SW registration failed: ', registrationError);
+            });
+        });
+      }
+      
+      // Load partners dynamically
+      async function loadPartners() {
+        try {
+          const response = await fetch('api/partners.php');
+          const result = await response.json();
+          
+          if (result.success && result.data.length > 0) {
+            const container = document.getElementById('partners-container');
+            container.innerHTML = '';
+            
+            result.data.forEach((partner, index) => {
+              const col = document.createElement('div');
+              col.className = 'col-md-4 text-center mb-4';
+              
+              const delay = (index % 3) + 1;
+              
+              col.innerHTML = `
+                <div class="partner-logo animate-fade-in delay-${delay}">
+                  <img src="${partner.logo}" alt="${partner.name}" class="img-fluid">
+                </div>
+              `;
+              
+              container.appendChild(col);
+            });
+          } else {
+            // Hide partners section if no partners
+            document.querySelector('.partners-section').style.display = 'none';
+          }
+        } catch (error) {
+          console.error('Error loading partners:', error);
+          // Hide partners section on error
+          document.querySelector('.partners-section').style.display = 'none';
+        }
+      }
+      
+      // Load partners on page load
+      document.addEventListener('DOMContentLoaded', loadPartners);
+      
+      // Filter functionality for gallery
+      document.querySelectorAll('.filter-btn').forEach(button => {
+        button.addEventListener('click', function() {
+          // Remove active class from all buttons
+          document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.classList.remove('active');
+          });
+          
+          // Add active class to clicked button
+          this.classList.add('active');
+          
+          const filterValue = this.getAttribute('data-filter');
+          const items = document.querySelectorAll('.gallery-item');
+          
+          items.forEach(item => {
+            if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+              item.style.display = 'block';
+            } else {
+              item.style.display = 'none';
+            }
+          });
+        });
+      });
+    </script>
+</body>
+</html>

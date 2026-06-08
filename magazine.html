@@ -1,0 +1,2258 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Contact - Hadiatou Kaba</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="stylesheet" href="css/animations.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <!-- Lotus icon favicon (Flaticon / Freepik) -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <noscript>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <link rel="stylesheet" href="css/style.css">
+      <link rel="stylesheet" href="css/animations.css">
+    </noscript>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="61493e33-c37a-418d-8317-effef8c1e0d4"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <!-- Mobile App Navigation -->
+    <nav class="app-navbar fixed-bottom d-lg-none">
+        <div class="app-nav-container">
+            <a class="nav-item" href="index.html">
+                <i class="fas fa-home nav-icon"></i>
+                <span class="nav-label">Accueil</span>
+            </a>
+            <a class="nav-item" href="magazine.html">
+                <i class="fas fa-book-open nav-icon"></i>
+                <span class="nav-label">Magazine</span>
+            </a>
+            <a class="nav-item" href="about.html">
+                <i class="fas fa-user nav-icon"></i>
+                <span class="nav-label">À Propos</span>
+            </a>
+            <a class="nav-item" href="video.html">
+                <i class="fas fa-video nav-icon"></i>
+                <span class="nav-label">Vidéos</span>
+            </a>
+        </div>
+    </nav>
+    
+    <!-- Desktop Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top d-none d-lg-block">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Hadiatou Kaba</a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="magazine.html">Magazine</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">À Propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="video.html">Vidéos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section hero-contact">
+        <!-- To use a video background, place your video file in the 'videos' folder and name it 'hero-contact.mp4' -->
+        <video autoplay muted loop playsinline preload="metadata" class="hero-video">
+            <source src="videos/hero-contact.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-slide-down">Contactez-moi</h1>
+            <blockquote class="hero-quote animate-slide-up">
+                "N'hésitez pas à me contacter pour toute question ou collaboration."
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <h2 class="section-title animate-slide-up">Formulaire de Contact</h2>
+                    <form class="contact-form animate-fade-in">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Nom complet</label>
+                            <input type="text" class="form-control" id="name" placeholder="Votre nom" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Adresse email</label>
+                            <input type="email" class="form-control" id="email" placeholder="votre@email.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="subject" class="form-label">Sujet</label>
+                            <input type="text" class="form-control" id="subject" placeholder="Sujet de votre message" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="5" placeholder="Votre message..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                    </form>
+                </div>
+                
+                <div class="col-lg-6">
+                    <h2 class="section-title animate-slide-up">Informations de Contact</h2>
+                    
+                    <div class="contact-info mb-5">
+                        <div class="info-item mb-4">
+                            <i class="fas fa-map-marker-alt me-3"></i>
+                            <div class="info-text">
+                                <h4>Adresse</h4>
+                                <p>Taouyah, Conakry, Guinée</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item mb-4">
+                            <i class="fas fa-envelope me-3"></i>
+                            <div class="info-text">
+                                <h4>Email</h4>
+                                <p>contact@hadiatoukaba.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item mb-4">
+                            <i class="fas fa-phone me-3"></i>
+                            <div class="info-text">
+                                <h4>Téléphone</h4>
+                                <p>+224 123 456 789</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <h3 class="section-title mt-5 animate-slide-up">Suivez-moi</h3>
+                    <div class="social-links">
+                        <a href="https://www.tiktok.com/@miss_kofi_2025" class="social-link me-3 mb-3 d-inline-block">
+                            <i class="fab fa-tiktok me-2"></i>TikTok
+                        </a>
+                        <a href="#" class="social-link me-3 mb-3 d-inline-block">
+                            <i class="fab fa-instagram me-2"></i>Instagram
+                        </a>
+                        <a href="#" class="social-link me-3 mb-3 d-inline-block">
+                            <i class="fab fa-facebook me-2"></i>Facebook
+                        </a>
+                        <a href="#" class="social-link me-3 mb-3 d-inline-block">
+                            <i class="fab fa-twitter me-2"></i>Twitter
+                        </a>
+                        <a href="#" class="social-link mb-3 d-inline-block">
+                            <i class="fab fa-youtube me-2"></i>YouTube
+                        </a>
+                    </div>
+                    
+                    <div class="hours mt-5">
+                        <h4 class="mb-3">Heures de disponibilité</h4>
+                        <p><strong>Lundi - Vendredi:</strong> 9h00 - 18h00</p>
+                        <p><strong>Samedi:</strong> 10h00 - 14h00</p>
+                        <p><strong>Dimanche:</strong> Fermé</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 animate-slide-up">Localisation</h2>
+            <div class="row">
+                <div class="col-12">
+                    <!-- Placeholder for map - replace with actual map integration -->
+                    <div class="map-placeholder text-center p-5">
+                        <i class="fas fa-map-marked-alt fa-3x mb-3"></i>
+                        <h3>Nous sommes situés à Conakry, Guinée</h3>
+                        <p>Pour nous trouver, utilisez votre application de navigation préférée</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5>Contact</h5>
+                    <address>
+                        <p><i class="fas fa-map-marker-alt me-2"></i>Taouyah, Conakry, Guinée</p>
+                        <p><i class="fas fa-envelope me-2"></i>contact@hadiatoukaba.com</p>
+                        <p><i class="fas fa-phone me-2"></i>+224 123 456 789</p>
+                    </address>
+                </div>
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5>Réseaux Sociaux</h5>
+                    <div class="social-icons">
+                        <a href="https://www.tiktok.com/@miss_kofi_2025" class="me-3"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <h5>Liens Rapides</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="magazine.html">Magazine</a></li>
+                        <li><a href="about.html">À Propos</a></li>
+                        <li><a href="video.html">Vidéos</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="mt-4 mb-3">
+            <div class="text-center">
+                <p>&copy; 2025 Hadiatou Kaba. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/video-background.js"></script>
+    <script>
+      // Register service worker
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then(registration => {
+              console.log('SW registered: ', registration);
+            })
+            .catch(registrationError => {
+              console.log('SW registration failed: ', registrationError);
+            });
+        });
+      }
+      
+      // Contact form submission
+      document.querySelector('.contact-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const name = document.getElementById('name').value;
+        const email = document.getElementById('email').value;
+        const subject = document.getElementById('subject').value;
+        const message = document.getElementById('message').value;
+        
+        // Here you would typically send the form data to your server
+        alert('Merci pour votre message ' + name + '! Nous vous répondrons dans les plus brefs délais.');
+        
+        // Reset form
+        this.reset();
+      });
+    </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Contact - Hadiatou Kaba</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="stylesheet" href="css/animations.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <noscript>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <link rel="stylesheet" href="css/style.css">
+      <link rel="stylesheet" href="css/animations.css">
+    </noscript>
+</head>
+<body>
+    <!-- Navigation -->
+    <!-- Mobile App Navigation -->
+    <nav class="app-navbar fixed-bottom d-lg-none">
+        <div class="app-nav-container">
+            <a class="nav-item" href="index.html">
+                <i class="fas fa-home nav-icon"></i>
+                <span class="nav-label">Accueil</span>
+            </a>
+            <a class="nav-item" href="magazine.html">
+                <i class="fas fa-book-open nav-icon"></i>
+                <span class="nav-label">Magazine</span>
+            </a>
+            <a class="nav-item" href="about.html">
+                <i class="fas fa-user nav-icon"></i>
+                <span class="nav-label">À Propos</span>
+            </a>
+            <a class="nav-item" href="video.html">
+                <i class="fas fa-video nav-icon"></i>
+                <span class="nav-label">Vidéos</span>
+            </a>
+        </div>
+    </nav>
+    
+    <!-- Desktop Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top d-none d-lg-block">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Hadiatou Kaba</a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="magazine.html">Magazine</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">À Propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="video.html">Vidéos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section hero-contact">
+        <!-- To use a video background, place your video file in the 'videos' folder and name it 'hero-contact.mp4' -->
+        <video autoplay muted loop playsinline preload="metadata" class="hero-video">
+            <source src="videos/hero-contact.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-slide-down">Contactez-moi</h1>
+            <blockquote class="hero-quote animate-slide-up">
+                "N'hésitez pas à me contacter pour toute question ou collaboration."
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <h2 class="section-title animate-slide-up">Formulaire de Contact</h2>
+                    <form class="contact-form animate-fade-in">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Nom complet</label>
+                            <input type="text" class="form-control" id="name" placeholder="Votre nom" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Adresse email</label>
+                            <input type="email" class="form-control" id="email" placeholder="votre@email.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="subject" class="form-label">Sujet</label>
+                            <input type="text" class="form-control" id="subject" placeholder="Sujet de votre message" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="5" placeholder="Votre message..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                    </form>
+                </div>
+                
+                <div class="col-lg-6">
+                    <h2 class="section-title animate-slide-up">Informations de Contact</h2>
+                    
+                    <div class="contact-info mb-5">
+                        <div class="info-item mb-4">
+                            <i class="fas fa-map-marker-alt me-3"></i>
+                            <div class="info-text">
+                                <h4>Adresse</h4>
+                                <p>Taouyah, Conakry, Guinée</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item mb-4">
+                            <i class="fas fa-envelope me-3"></i>
+                            <div class="info-text">
+                                <h4>Email</h4>
+                                <p>contact@hadiatoukaba.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item mb-4">
+                            <i class="fas fa-phone me-3"></i>
+                            <div class="info-text">
+                                <h4>Téléphone</h4>
+                                <p>+224 123 456 789</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <h3 class="section-title mt-5 animate-slide-up">Suivez-moi</h3>
+                    <div class="social-links">
+                        <a href="https://www.tiktok.com/@miss_kofi_2025" class="social-link me-3 mb-3 d-inline-block">
+                            <i class="fab fa-tiktok me-2"></i>TikTok
+                        </a>
+                        <a href="#" class="social-link me-3 mb-3 d-inline-block">
+                            <i class="fab fa-instagram me-2"></i>Instagram
+                        </a>
+                        <a href="#" class="social-link me-3 mb-3 d-inline-block">
+                            <i class="fab fa-facebook me-2"></i>Facebook
+                        </a>
+                        <a href="#" class="social-link me-3 mb-3 d-inline-block">
+                            <i class="fab fa-twitter me-2"></i>Twitter
+                        </a>
+                        <a href="#" class="social-link mb-3 d-inline-block">
+                            <i class="fab fa-youtube me-2"></i>YouTube
+                        </a>
+                    </div>
+                    
+                    <div class="hours mt-5">
+                        <h4 class="mb-3">Heures de disponibilité</h4>
+                        <p><strong>Lundi - Vendredi:</strong> 9h00 - 18h00</p>
+                        <p><strong>Samedi:</strong> 10h00 - 14h00</p>
+                        <p><strong>Dimanche:</strong> Fermé</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 animate-slide-up">Localisation</h2>
+            <div class="row">
+                <div class="col-12">
+                    <!-- Placeholder for map - replace with actual map integration -->
+                    <div class="map-placeholder text-center p-5">
+                        <i class="fas fa-map-marked-alt fa-3x mb-3"></i>
+                        <h3>Nous sommes situés à Conakry, Guinée</h3>
+                        <p>Pour nous trouver, utilisez votre application de navigation préférée</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5>Contact</h5>
+                    <address>
+                        <p><i class="fas fa-map-marker-alt me-2"></i>Taouyah, Conakry, Guinée</p>
+                        <p><i class="fas fa-envelope me-2"></i>contact@hadiatoukaba.com</p>
+                        <p><i class="fas fa-phone me-2"></i>+224 123 456 789</p>
+                    </address>
+                </div>
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5>Réseaux Sociaux</h5>
+                    <div class="social-icons">
+                        <a href="https://www.tiktok.com/@miss_kofi_2025" class="me-3"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <h5>Liens Rapides</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="magazine.html">Magazine</a></li>
+                        <li><a href="about.html">À Propos</a></li>
+                        <li><a href="video.html">Vidéos</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="mt-4 mb-3">
+            <div class="text-center">
+                <p>&copy; 2025 Hadiatou Kaba. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/video-background.js"></script>
+    <script>
+      // Register service worker
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then(registration => {
+              console.log('SW registered: ', registration);
+            })
+            .catch(registrationError => {
+              console.log('SW registration failed: ', registrationError);
+            });
+        });
+      }
+      
+      // Contact form submission
+      document.querySelector('.contact-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const name = document.getElementById('name').value;
+        const email = document.getElementById('email').value;
+        const subject = document.getElementById('subject').value;
+        const message = document.getElementById('message').value;
+        
+        // Here you would typically send the form data to your server
+        alert('Merci pour votre message ' + name + '! Nous vous répondrons dans les plus brefs délais.');
+        
+        // Reset form
+        this.reset();
+      });
+    </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Contact - Hadiatou Kaba</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="stylesheet" href="css/animations.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <noscript>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <link rel="stylesheet" href="css/style.css">
+      <link rel="stylesheet" href="css/animations.css">
+    </noscript>
+</head>
+<body>
+    <!-- Navigation -->
+    <!-- Mobile App Navigation -->
+    <nav class="app-navbar fixed-bottom d-lg-none">
+        <div class="app-nav-container">
+            <a class="nav-item" href="index.html">
+                <i class="fas fa-home nav-icon"></i>
+                <span class="nav-label">Accueil</span>
+            </a>
+            <a class="nav-item" href="magazine.html">
+                <i class="fas fa-book-open nav-icon"></i>
+                <span class="nav-label">Magazine</span>
+            </a>
+            <a class="nav-item" href="about.html">
+                <i class="fas fa-user nav-icon"></i>
+                <span class="nav-label">À Propos</span>
+            </a>
+            <a class="nav-item" href="video.html">
+                <i class="fas fa-video nav-icon"></i>
+                <span class="nav-label">Vidéos</span>
+            </a>
+        </div>
+    </nav>
+    
+    <!-- Desktop Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top d-none d-lg-block">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Hadiatou Kaba</a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="magazine.html">Magazine</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">À Propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="video.html">Vidéos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section hero-contact">
+        <!-- To use a video background, place your video file in the 'videos' folder and name it 'hero-contact.mp4' -->
+        <video autoplay muted loop playsinline preload="metadata" class="hero-video">
+            <source src="videos/hero-contact.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-slide-down">Contactez-moi</h1>
+            <blockquote class="hero-quote animate-slide-up">
+                "N'hésitez pas à me contacter pour toute question ou collaboration."
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <h2 class="section-title animate-slide-up">Formulaire de Contact</h2>
+                    <form class="contact-form animate-fade-in">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Nom complet</label>
+                            <input type="text" class="form-control" id="name" placeholder="Votre nom" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Adresse email</label>
+                            <input type="email" class="form-control" id="email" placeholder="votre@email.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="subject" class="form-label">Sujet</label>
+                            <input type="text" class="form-control" id="subject" placeholder="Sujet de votre message" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="5" placeholder="Votre message..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                    </form>
+                </div>
+                
+                <div class="col-lg-6">
+                    <h2 class="section-title animate-slide-up">Informations de Contact</h2>
+                    
+                    <div class="contact-info mb-5">
+                        <div class="info-item mb-4">
+                            <i class="fas fa-map-marker-alt me-3"></i>
+                            <div class="info-text">
+                                <h4>Adresse</h4>
+                                <p>Taouyah, Conakry, Guinée</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item mb-4">
+                            <i class="fas fa-envelope me-3"></i>
+                            <div class="info-text">
+                                <h4>Email</h4>
+                                <p>contact@hadiatoukaba.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item mb-4">
+                            <i class="fas fa-phone me-3"></i>
+                            <div class="info-text">
+                                <h4>Téléphone</h4>
+                                <p>+224 123 456 789</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <h3 class="section-title mt-5 animate-slide-up">Suivez-moi</h3>
+                    <div class="social-links">
+                        <a href="https://www.tiktok.com/@miss_kofi_2025" class="social-link me-3 mb-3 d-inline-block">
+                            <i class="fab fa-tiktok me-2"></i>TikTok
+                        </a>
+                        <a href="#" class="social-link me-3 mb-3 d-inline-block">
+                            <i class="fab fa-instagram me-2"></i>Instagram
+                        </a>
+                        <a href="#" class="social-link me-3 mb-3 d-inline-block">
+                            <i class="fab fa-facebook me-2"></i>Facebook
+                        </a>
+                        <a href="#" class="social-link me-3 mb-3 d-inline-block">
+                            <i class="fab fa-twitter me-2"></i>Twitter
+                        </a>
+                        <a href="#" class="social-link mb-3 d-inline-block">
+                            <i class="fab fa-youtube me-2"></i>YouTube
+                        </a>
+                    </div>
+                    
+                    <div class="hours mt-5">
+                        <h4 class="mb-3">Heures de disponibilité</h4>
+                        <p><strong>Lundi - Vendredi:</strong> 9h00 - 18h00</p>
+                        <p><strong>Samedi:</strong> 10h00 - 14h00</p>
+                        <p><strong>Dimanche:</strong> Fermé</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 animate-slide-up">Localisation</h2>
+            <div class="row">
+                <div class="col-12">
+                    <!-- Placeholder for map - replace with actual map integration -->
+                    <div class="map-placeholder text-center p-5">
+                        <i class="fas fa-map-marked-alt fa-3x mb-3"></i>
+                        <h3>Nous sommes situés à Conakry, Guinée</h3>
+                        <p>Pour nous trouver, utilisez votre application de navigation préférée</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5>Contact</h5>
+                    <address>
+                        <p><i class="fas fa-map-marker-alt me-2"></i>Taouyah, Conakry, Guinée</p>
+                        <p><i class="fas fa-envelope me-2"></i>contact@hadiatoukaba.com</p>
+                        <p><i class="fas fa-phone me-2"></i>+224 123 456 789</p>
+                    </address>
+                </div>
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5>Réseaux Sociaux</h5>
+                    <div class="social-icons">
+                        <a href="https://www.tiktok.com/@miss_kofi_2025" class="me-3"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <h5>Liens Rapides</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="magazine.html">Magazine</a></li>
+                        <li><a href="about.html">À Propos</a></li>
+                        <li><a href="video.html">Vidéos</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="mt-4 mb-3">
+            <div class="text-center">
+                <p>&copy; 2025 Hadiatou Kaba. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/video-background.js"></script>
+    <script>
+      // Register service worker
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then(registration => {
+              console.log('SW registered: ', registration);
+            })
+            .catch(registrationError => {
+              console.log('SW registration failed: ', registrationError);
+            });
+        });
+      }
+      
+      // Contact form submission
+      document.querySelector('.contact-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        const name = document.getElementById('name').value;
+        const email = document.getElementById('email').value;
+        const subject = document.getElementById('subject').value;
+        const message = document.getElementById('message').value;
+        
+        // Here you would typically send the form data to your server
+        alert('Merci pour votre message ' + name + '! Nous vous répondrons dans les plus brefs délais.');
+        
+        // Reset form
+        this.reset();
+      });
+    </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Actualités - Hadiatou Kaba</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="stylesheet" href="css/animations.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <noscript>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <link rel="stylesheet" href="css/style.css">
+      <link rel="stylesheet" href="css/animations.css">
+    </noscript>
+</head>
+<body>
+    <!-- Navigation -->
+    <!-- Mobile App Navigation -->
+    <nav class="app-navbar fixed-bottom d-lg-none">
+        <div class="app-nav-container">
+            <a class="nav-item" href="index.html">
+                <i class="fas fa-home nav-icon"></i>
+                <span class="nav-label">Accueil</span>
+            </a>
+            <a class="nav-item active" href="actualites.html">
+                <i class="fas fa-newspaper nav-icon"></i>
+                <span class="nav-label">Actualités</span>
+            </a>
+            <a class="nav-item" href="about.html">
+                <i class="fas fa-user nav-icon"></i>
+                <span class="nav-label">À Propos</span>
+            </a>
+            <a class="nav-item" href="video.html">
+                <i class="fas fa-video nav-icon"></i>
+                <span class="nav-label">Vidéos</span>
+            </a>
+        </div>
+    </nav>
+    
+    <!-- Desktop Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top d-none d-lg-block">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Hadiatou Kaba</a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="actualites.html">Actualités</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">À Propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="video.html">Vidéos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section hero-actualites">
+        <!-- To use a video background, place your video file in the 'videos' folder and name it 'hero-actualites.mp4' -->
+        <video autoplay muted loop playsinline preload="metadata" class="hero-video">
+            <source src="videos/hero-actualites.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-slide-down">Actualités</h1>
+            <p class="hero-subtitle animate-slide-up">Restez informé de mes dernières nouvelles, événements et activités</p>
+        </div>
+    </section>
+
+    <!-- Actualités Content -->
+    <section class="actualites-section py-5">
+        <div class="container">
+            <!-- Category Filter -->
+            <div class="filters text-center mb-5">
+                <button class="filter-btn active" data-filter="all">Toutes</button>
+                <button class="filter-btn" data-filter="news">Actualités</button>
+                <button class="filter-btn" data-filter="event">Événements</button>
+                <button class="filter-btn" data-filter="media">Médias</button>
+            </div>
+
+            <!-- Posts Grid -->
+            <div class="row" id="posts-grid">
+                <!-- News Update Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="news">
+                    <div class="post-card card animate-fade-in">
+                        <img src="images/news1.jpg" class="card-img-top" alt="Actualité 1">
+                        <div class="card-body">
+                            <span class="post-category">Actualité</span>
+                            <h3 class="card-title">Nouvelle nomination importante</h3>
+                            <p class="card-text">
+                                Je suis fière d'annoncer ma nouvelle nomination en tant qu'ambassadrice pour une cause...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 15 Jan 2025</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 2 min</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-pink mt-3">Lire la suite</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event Announcement Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="event">
+                    <div class="post-card card animate-fade-in delay-1">
+                        <img src="images/event1.jpg" class="card-img-top" alt="Événement 1">
+                        <div class="card-body">
+                            <span class="post-category event-tag">Événement</span>
+                            <h3 class="card-title">Cérémonie de remise de prix</h3>
+                            <p class="card-text">
+                                Participation à la cérémonie annuelle de remise de prix pour les jeunes leaders...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 20 Jan 2025</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 3 min</span>
+                            </div>
+                            <div class="event-details">
+                                <p><i class="fas fa-map-marker-alt me-1"></i> Conakry, Guinée</p>
+                                <p><i class="fas fa-clock me-1"></i> 18:00 - 22:00</p>
+                            </div>
+                            <a href="#" class="btn btn-pink mt-2">Plus d'infos</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Media Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="media">
+                    <div class="post-card card animate-fade-in delay-2">
+                        <div class="ratio ratio-16x9">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Vidéo Média" allowfullscreen></iframe>
+                        </div>
+                        <div class="card-body">
+                            <span class="post-category media-tag">Média</span>
+                            <h3 class="card-title">Interview exclusive</h3>
+                            <p class="card-text">
+                                Regardez mon interview exclusive où je parle de mon parcours et de mes projets futurs...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 10 Jan 2025</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 5 min</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-pink mt-3">Voir la vidéo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- News Update Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="news">
+                    <div class="post-card card animate-fade-in delay-3">
+                        <img src="images/news2.jpg" class="card-img-top" alt="Actualité 2">
+                        <div class="card-body">
+                            <span class="post-category">Actualité</span>
+                            <h3 class="card-title">Partenariat stratégique</h3>
+                            <p class="card-text">
+                                Signature d'un partenariat stratégique avec une organisation internationale pour...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 5 Jan 2025</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 2 min</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-pink mt-3">Lire la suite</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event Announcement Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="event">
+                    <div class="post-card card animate-fade-in delay-4">
+                        <img src="images/event2.jpg" class="card-img-top" alt="Événement 2">
+                        <div class="card-body">
+                            <span class="post-category event-tag">Événement</span>
+                            <h3 class="card-title">Conférence sur l'éducation</h3>
+                            <p class="card-text">
+                                Intervention à la conférence internationale sur l'éducation des jeunes filles en Afrique...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 25 Déc 2024</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 3 min</span>
+                            </div>
+                            <div class="event-details">
+                                <p><i class="fas fa-map-marker-alt me-1"></i> Abidjan, Côte d'Ivoire</p>
+                                <p><i class="fas fa-clock me-1"></i> 09:00 - 16:00</p>
+                            </div>
+                            <a href="#" class="btn btn-pink mt-2">Plus d'infos</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Media Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="media">
+                    <div class="post-card card animate-fade-in delay-5">
+                        <img src="images/media1.jpg" class="card-img-top" alt="Galerie Média">
+                        <div class="card-body">
+                            <span class="post-category media-tag">Média</span>
+                            <h3 class="card-title">Galerie photo événement</h3>
+                            <p class="card-text">
+                                Découvrez les magnifiques photos de la cérémonie de remise de couronne avec tous les détails...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 30 Déc 2024</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 2 min</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-pink mt-3">Voir la galerie</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- News Update Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="news">
+                    <div class="post-card card animate-fade-in delay-6">
+                        <img src="images/news3.jpg" class="card-img-top" alt="Actualité 3">
+                        <div class="card-body">
+                            <span class="post-category">Actualité</span>
+                            <h3 class="card-title">Projet humanitaire</h3>
+                            <p class="card-text">
+                                Lancement d'un nouveau projet humanitaire pour soutenir les enfants défavorisés...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 18 Déc 2024</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 3 min</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-pink mt-3">Lire la suite</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event Announcement Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="event">
+                    <div class="post-card card animate-fade-in delay-7">
+                        <img src="images/event3.jpg" class="card-img-top" alt="Événement 3">
+                        <div class="card-body">
+                            <span class="post-category event-tag">Événement</span>
+                            <h3 class="card-title">Séminaire leadership</h3>
+                            <p class="card-text">
+                                Animation d'un séminaire sur le leadership féminin destiné aux jeunes entrepreneuses...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 10 Déc 2024</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 2 min</span>
+                            </div>
+                            <div class="event-details">
+                                <p><i class="fas fa-map-marker-alt me-1"></i> Dakar, Sénégal</p>
+                                <p><i class="fas fa-clock me-1"></i> 10:00 - 17:00</p>
+                            </div>
+                            <a href="#" class="btn btn-pink mt-2">Plus d'infos</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Media Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="media">
+                    <div class="post-card card animate-fade-in delay-8">
+                        <div class="ratio ratio-16x9">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Vidéo Média 2" allowfullscreen></iframe>
+                        </div>
+                        <div class="card-body">
+                            <span class="post-category media-tag">Média</span>
+                            <h3 class="card-title">Documentaire exclusif</h3>
+                            <p class="card-text">
+                                Découvrez le documentaire exclusif sur mon parcours de Miss Kofi Annan et mon travail...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 5 Déc 2024</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 8 min</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-pink mt-3">Voir le docu</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="section-title mb-4">Restez informé</h2>
+                    <p class="lead">Abonnez-vous à notre newsletter pour recevoir nos dernières actualités directement dans votre boîte mail.</p>
+                    <form class="newsletter-form d-flex flex-column flex-md-row gap-3 justify-content-center">
+                        <input type="email" class="form-control" placeholder="Votre adresse email" required>
+                        <button type="submit" class="btn btn-pink">S'abonner</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5>Contact</h5>
+                    <address>
+                        <p><i class="fas fa-map-marker-alt me-2"></i>Taouyah, Conakry, Guinée</p>
+                        <p><i class="fas fa-envelope me-2"></i>contact@hadiatoukaba.com</p>
+                    </address>
+                </div>
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5>Réseaux Sociaux</h5>
+                    <div class="social-icons">
+                        <a href="https://www.tiktok.com/@miss_kofi_2025" class="me-3"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <h5>Liens Rapides</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="actualites.html">Actualités</a></li>
+                        <li><a href="about.html">À Propos</a></li>
+                        <li><a href="video.html">Vidéos</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="mt-4 mb-3">
+            <div class="text-center">
+                <p>&copy; 2025 Hadiatou Kaba. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/video-background.js"></script>
+    <script>
+      // Register service worker
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then(registration => {
+              console.log('SW registered: ', registration);
+            })
+            .catch(registrationError => {
+              console.log('SW registration failed: ', registrationError);
+            });
+        });
+      }
+      
+      // Filter functionality for posts
+      document.querySelectorAll('.filter-btn').forEach(button => {
+        button.addEventListener('click', function() {
+          // Remove active class from all buttons
+          document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.classList.remove('active');
+          });
+          
+          // Add active class to clicked button
+          this.classList.add('active');
+          
+          const filterValue = this.getAttribute('data-filter');
+          const posts = document.querySelectorAll('[data-category]');
+          
+          posts.forEach(post => {
+            if (filterValue === 'all' || post.getAttribute('data-category') === filterValue) {
+              post.style.display = 'block';
+            } else {
+              post.style.display = 'none';
+            }
+          });
+        });
+      });
+    </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Actualités - Hadiatou Kaba</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="stylesheet" href="css/animations.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <noscript>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <link rel="stylesheet" href="css/style.css">
+      <link rel="stylesheet" href="css/animations.css">
+    </noscript>
+</head>
+<body>
+    <!-- Navigation -->
+    <!-- Mobile App Navigation -->
+    <nav class="app-navbar fixed-bottom d-lg-none">
+        <div class="app-nav-container">
+            <a class="nav-item" href="index.html">
+                <i class="fas fa-home nav-icon"></i>
+                <span class="nav-label">Accueil</span>
+            </a>
+            <a class="nav-item active" href="actualites.html">
+                <i class="fas fa-newspaper nav-icon"></i>
+                <span class="nav-label">Actualités</span>
+            </a>
+            <a class="nav-item" href="about.html">
+                <i class="fas fa-user nav-icon"></i>
+                <span class="nav-label">À Propos</span>
+            </a>
+            <a class="nav-item" href="video.html">
+                <i class="fas fa-video nav-icon"></i>
+                <span class="nav-label">Vidéos</span>
+            </a>
+        </div>
+    </nav>
+    
+    <!-- Desktop Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top d-none d-lg-block">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Hadiatou Kaba</a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="actualites.html">Actualités</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">À Propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="video.html">Vidéos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section hero-actualites">
+        <!-- To use a video background, place your video file in the 'videos' folder and name it 'hero-actualites.mp4' -->
+        <video autoplay muted loop playsinline preload="metadata" class="hero-video">
+            <source src="videos/hero-actualites.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-slide-down">Actualités</h1>
+            <p class="hero-subtitle animate-slide-up">Restez informé de mes dernières nouvelles, événements et activités</p>
+        </div>
+    </section>
+
+    <!-- Actualités Content -->
+    <section class="actualites-section py-5">
+        <div class="container">
+            <!-- Category Filter -->
+            <div class="filters text-center mb-5">
+                <button class="filter-btn active" data-filter="all">Toutes</button>
+                <button class="filter-btn" data-filter="news">Actualités</button>
+                <button class="filter-btn" data-filter="event">Événements</button>
+                <button class="filter-btn" data-filter="media">Médias</button>
+            </div>
+
+            <!-- Posts Grid -->
+            <div class="row" id="posts-grid">
+                <!-- News Update Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="news">
+                    <div class="post-card card animate-fade-in">
+                        <img src="images/news1.jpg" class="card-img-top" alt="Actualité 1">
+                        <div class="card-body">
+                            <span class="post-category">Actualité</span>
+                            <h3 class="card-title">Nouvelle nomination importante</h3>
+                            <p class="card-text">
+                                Je suis fière d'annoncer ma nouvelle nomination en tant qu'ambassadrice pour une cause...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 15 Jan 2025</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 2 min</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-pink mt-3">Lire la suite</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event Announcement Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="event">
+                    <div class="post-card card animate-fade-in delay-1">
+                        <img src="images/event1.jpg" class="card-img-top" alt="Événement 1">
+                        <div class="card-body">
+                            <span class="post-category event-tag">Événement</span>
+                            <h3 class="card-title">Cérémonie de remise de prix</h3>
+                            <p class="card-text">
+                                Participation à la cérémonie annuelle de remise de prix pour les jeunes leaders...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 20 Jan 2025</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 3 min</span>
+                            </div>
+                            <div class="event-details">
+                                <p><i class="fas fa-map-marker-alt me-1"></i> Conakry, Guinée</p>
+                                <p><i class="fas fa-clock me-1"></i> 18:00 - 22:00</p>
+                            </div>
+                            <a href="#" class="btn btn-pink mt-2">Plus d'infos</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Media Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="media">
+                    <div class="post-card card animate-fade-in delay-2">
+                        <div class="ratio ratio-16x9">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Vidéo Média" allowfullscreen></iframe>
+                        </div>
+                        <div class="card-body">
+                            <span class="post-category media-tag">Média</span>
+                            <h3 class="card-title">Interview exclusive</h3>
+                            <p class="card-text">
+                                Regardez mon interview exclusive où je parle de mon parcours et de mes projets futurs...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 10 Jan 2025</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 5 min</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-pink mt-3">Voir la vidéo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- News Update Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="news">
+                    <div class="post-card card animate-fade-in delay-3">
+                        <img src="images/news2.jpg" class="card-img-top" alt="Actualité 2">
+                        <div class="card-body">
+                            <span class="post-category">Actualité</span>
+                            <h3 class="card-title">Partenariat stratégique</h3>
+                            <p class="card-text">
+                                Signature d'un partenariat stratégique avec une organisation internationale pour...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 5 Jan 2025</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 2 min</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-pink mt-3">Lire la suite</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event Announcement Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="event">
+                    <div class="post-card card animate-fade-in delay-4">
+                        <img src="images/event2.jpg" class="card-img-top" alt="Événement 2">
+                        <div class="card-body">
+                            <span class="post-category event-tag">Événement</span>
+                            <h3 class="card-title">Conférence sur l'éducation</h3>
+                            <p class="card-text">
+                                Intervention à la conférence internationale sur l'éducation des jeunes filles en Afrique...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 25 Déc 2024</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 3 min</span>
+                            </div>
+                            <div class="event-details">
+                                <p><i class="fas fa-map-marker-alt me-1"></i> Abidjan, Côte d'Ivoire</p>
+                                <p><i class="fas fa-clock me-1"></i> 09:00 - 16:00</p>
+                            </div>
+                            <a href="#" class="btn btn-pink mt-2">Plus d'infos</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Media Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="media">
+                    <div class="post-card card animate-fade-in delay-5">
+                        <img src="images/media1.jpg" class="card-img-top" alt="Galerie Média">
+                        <div class="card-body">
+                            <span class="post-category media-tag">Média</span>
+                            <h3 class="card-title">Galerie photo événement</h3>
+                            <p class="card-text">
+                                Découvrez les magnifiques photos de la cérémonie de remise de couronne avec tous les détails...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 30 Déc 2024</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 2 min</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-pink mt-3">Voir la galerie</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- News Update Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="news">
+                    <div class="post-card card animate-fade-in delay-6">
+                        <img src="images/news3.jpg" class="card-img-top" alt="Actualité 3">
+                        <div class="card-body">
+                            <span class="post-category">Actualité</span>
+                            <h3 class="card-title">Projet humanitaire</h3>
+                            <p class="card-text">
+                                Lancement d'un nouveau projet humanitaire pour soutenir les enfants défavorisés...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 18 Déc 2024</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 3 min</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-pink mt-3">Lire la suite</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event Announcement Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="event">
+                    <div class="post-card card animate-fade-in delay-7">
+                        <img src="images/event3.jpg" class="card-img-top" alt="Événement 3">
+                        <div class="card-body">
+                            <span class="post-category event-tag">Événement</span>
+                            <h3 class="card-title">Séminaire leadership</h3>
+                            <p class="card-text">
+                                Animation d'un séminaire sur le leadership féminin destiné aux jeunes entrepreneuses...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 10 Déc 2024</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 2 min</span>
+                            </div>
+                            <div class="event-details">
+                                <p><i class="fas fa-map-marker-alt me-1"></i> Dakar, Sénégal</p>
+                                <p><i class="fas fa-clock me-1"></i> 10:00 - 17:00</p>
+                            </div>
+                            <a href="#" class="btn btn-pink mt-2">Plus d'infos</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Media Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="media">
+                    <div class="post-card card animate-fade-in delay-8">
+                        <div class="ratio ratio-16x9">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Vidéo Média 2" allowfullscreen></iframe>
+                        </div>
+                        <div class="card-body">
+                            <span class="post-category media-tag">Média</span>
+                            <h3 class="card-title">Documentaire exclusif</h3>
+                            <p class="card-text">
+                                Découvrez le documentaire exclusif sur mon parcours de Miss Kofi Annan et mon travail...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 5 Déc 2024</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 8 min</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-pink mt-3">Voir le docu</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="section-title mb-4">Restez informé</h2>
+                    <p class="lead">Abonnez-vous à notre newsletter pour recevoir nos dernières actualités directement dans votre boîte mail.</p>
+                    <form class="newsletter-form d-flex flex-column flex-md-row gap-3 justify-content-center">
+                        <input type="email" class="form-control" placeholder="Votre adresse email" required>
+                        <button type="submit" class="btn btn-pink">S'abonner</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5>Contact</h5>
+                    <address>
+                        <p><i class="fas fa-map-marker-alt me-2"></i>Taouyah, Conakry, Guinée</p>
+                        <p><i class="fas fa-envelope me-2"></i>contact@hadiatoukaba.com</p>
+                    </address>
+                </div>
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5>Réseaux Sociaux</h5>
+                    <div class="social-icons">
+                        <a href="https://www.tiktok.com/@miss_kofi_2025" class="me-3"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <h5>Liens Rapides</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="actualites.html">Actualités</a></li>
+                        <li><a href="about.html">À Propos</a></li>
+                        <li><a href="video.html">Vidéos</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="mt-4 mb-3">
+            <div class="text-center">
+                <p>&copy; 2025 Hadiatou Kaba. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/video-background.js"></script>
+    <script>
+      // Register service worker
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then(registration => {
+              console.log('SW registered: ', registration);
+            })
+            .catch(registrationError => {
+              console.log('SW registration failed: ', registrationError);
+            });
+        });
+      }
+      
+      // Filter functionality for posts
+      document.querySelectorAll('.filter-btn').forEach(button => {
+        button.addEventListener('click', function() {
+          // Remove active class from all buttons
+          document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.classList.remove('active');
+          });
+          
+          // Add active class to clicked button
+          this.classList.add('active');
+          
+          const filterValue = this.getAttribute('data-filter');
+          const posts = document.querySelectorAll('[data-category]');
+          
+          posts.forEach(post => {
+            if (filterValue === 'all' || post.getAttribute('data-category') === filterValue) {
+              post.style.display = 'block';
+            } else {
+              post.style.display = 'none';
+            }
+          });
+        });
+      });
+    </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Actualités - Hadiatou Kaba</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="stylesheet" href="css/animations.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <noscript>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <link rel="stylesheet" href="css/style.css">
+      <link rel="stylesheet" href="css/animations.css">
+    </noscript>
+</head>
+<body>
+    <!-- Navigation -->
+    <!-- Mobile App Navigation -->
+    <nav class="app-navbar fixed-bottom d-lg-none">
+        <div class="app-nav-container">
+            <a class="nav-item" href="index.html">
+                <i class="fas fa-home nav-icon"></i>
+                <span class="nav-label">Accueil</span>
+            </a>
+            <a class="nav-item active" href="actualites.html">
+                <i class="fas fa-newspaper nav-icon"></i>
+                <span class="nav-label">Actualités</span>
+            </a>
+            <a class="nav-item" href="about.html">
+                <i class="fas fa-user nav-icon"></i>
+                <span class="nav-label">À Propos</span>
+            </a>
+            <a class="nav-item" href="video.html">
+                <i class="fas fa-video nav-icon"></i>
+                <span class="nav-label">Vidéos</span>
+            </a>
+        </div>
+    </nav>
+    
+    <!-- Desktop Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top d-none d-lg-block">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Hadiatou Kaba</a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="actualites.html">Actualités</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">À Propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="video.html">Vidéos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section hero-actualites">
+        <!-- To use a video background, place your video file in the 'videos' folder and name it 'hero-actualites.mp4' -->
+        <video autoplay muted loop playsinline preload="metadata" class="hero-video">
+            <source src="videos/hero-actualites.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-slide-down">Actualités</h1>
+            <p class="hero-subtitle animate-slide-up">Restez informé de mes dernières nouvelles, événements et activités</p>
+        </div>
+    </section>
+
+    <!-- Actualités Content -->
+    <section class="actualites-section py-5">
+        <div class="container">
+            <!-- Category Filter -->
+            <div class="filters text-center mb-5">
+                <button class="filter-btn active" data-filter="all">Toutes</button>
+                <button class="filter-btn" data-filter="news">Actualités</button>
+                <button class="filter-btn" data-filter="event">Événements</button>
+                <button class="filter-btn" data-filter="media">Médias</button>
+            </div>
+
+            <!-- Posts Grid -->
+            <div class="row" id="posts-grid">
+                <!-- News Update Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="news">
+                    <div class="post-card card animate-fade-in">
+                        <img src="images/news1.jpg" class="card-img-top" alt="Actualité 1">
+                        <div class="card-body">
+                            <span class="post-category">Actualité</span>
+                            <h3 class="card-title">Nouvelle nomination importante</h3>
+                            <p class="card-text">
+                                Je suis fière d'annoncer ma nouvelle nomination en tant qu'ambassadrice pour une cause...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 15 Jan 2025</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 2 min</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-pink mt-3">Lire la suite</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event Announcement Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="event">
+                    <div class="post-card card animate-fade-in delay-1">
+                        <img src="images/event1.jpg" class="card-img-top" alt="Événement 1">
+                        <div class="card-body">
+                            <span class="post-category event-tag">Événement</span>
+                            <h3 class="card-title">Cérémonie de remise de prix</h3>
+                            <p class="card-text">
+                                Participation à la cérémonie annuelle de remise de prix pour les jeunes leaders...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 20 Jan 2025</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 3 min</span>
+                            </div>
+                            <div class="event-details">
+                                <p><i class="fas fa-map-marker-alt me-1"></i> Conakry, Guinée</p>
+                                <p><i class="fas fa-clock me-1"></i> 18:00 - 22:00</p>
+                            </div>
+                            <a href="#" class="btn btn-pink mt-2">Plus d'infos</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Media Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="media">
+                    <div class="post-card card animate-fade-in delay-2">
+                        <div class="ratio ratio-16x9">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Vidéo Média" allowfullscreen></iframe>
+                        </div>
+                        <div class="card-body">
+                            <span class="post-category media-tag">Média</span>
+                            <h3 class="card-title">Interview exclusive</h3>
+                            <p class="card-text">
+                                Regardez mon interview exclusive où je parle de mon parcours et de mes projets futurs...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 10 Jan 2025</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 5 min</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-pink mt-3">Voir la vidéo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- News Update Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="news">
+                    <div class="post-card card animate-fade-in delay-3">
+                        <img src="images/news2.jpg" class="card-img-top" alt="Actualité 2">
+                        <div class="card-body">
+                            <span class="post-category">Actualité</span>
+                            <h3 class="card-title">Partenariat stratégique</h3>
+                            <p class="card-text">
+                                Signature d'un partenariat stratégique avec une organisation internationale pour...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 5 Jan 2025</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 2 min</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-pink mt-3">Lire la suite</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event Announcement Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="event">
+                    <div class="post-card card animate-fade-in delay-4">
+                        <img src="images/event2.jpg" class="card-img-top" alt="Événement 2">
+                        <div class="card-body">
+                            <span class="post-category event-tag">Événement</span>
+                            <h3 class="card-title">Conférence sur l'éducation</h3>
+                            <p class="card-text">
+                                Intervention à la conférence internationale sur l'éducation des jeunes filles en Afrique...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 25 Déc 2024</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 3 min</span>
+                            </div>
+                            <div class="event-details">
+                                <p><i class="fas fa-map-marker-alt me-1"></i> Abidjan, Côte d'Ivoire</p>
+                                <p><i class="fas fa-clock me-1"></i> 09:00 - 16:00</p>
+                            </div>
+                            <a href="#" class="btn btn-pink mt-2">Plus d'infos</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Media Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="media">
+                    <div class="post-card card animate-fade-in delay-5">
+                        <img src="images/media1.jpg" class="card-img-top" alt="Galerie Média">
+                        <div class="card-body">
+                            <span class="post-category media-tag">Média</span>
+                            <h3 class="card-title">Galerie photo événement</h3>
+                            <p class="card-text">
+                                Découvrez les magnifiques photos de la cérémonie de remise de couronne avec tous les détails...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 30 Déc 2024</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 2 min</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-pink mt-3">Voir la galerie</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- News Update Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="news">
+                    <div class="post-card card animate-fade-in delay-6">
+                        <img src="images/news3.jpg" class="card-img-top" alt="Actualité 3">
+                        <div class="card-body">
+                            <span class="post-category">Actualité</span>
+                            <h3 class="card-title">Projet humanitaire</h3>
+                            <p class="card-text">
+                                Lancement d'un nouveau projet humanitaire pour soutenir les enfants défavorisés...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 18 Déc 2024</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 3 min</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-pink mt-3">Lire la suite</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event Announcement Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="event">
+                    <div class="post-card card animate-fade-in delay-7">
+                        <img src="images/event3.jpg" class="card-img-top" alt="Événement 3">
+                        <div class="card-body">
+                            <span class="post-category event-tag">Événement</span>
+                            <h3 class="card-title">Séminaire leadership</h3>
+                            <p class="card-text">
+                                Animation d'un séminaire sur le leadership féminin destiné aux jeunes entrepreneuses...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 10 Déc 2024</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 2 min</span>
+                            </div>
+                            <div class="event-details">
+                                <p><i class="fas fa-map-marker-alt me-1"></i> Dakar, Sénégal</p>
+                                <p><i class="fas fa-clock me-1"></i> 10:00 - 17:00</p>
+                            </div>
+                            <a href="#" class="btn btn-pink mt-2">Plus d'infos</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Media Post -->
+                <div class="col-lg-4 col-md-6 col-sm-12 mb-4" data-category="media">
+                    <div class="post-card card animate-fade-in delay-8">
+                        <div class="ratio ratio-16x9">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Vidéo Média 2" allowfullscreen></iframe>
+                        </div>
+                        <div class="card-body">
+                            <span class="post-category media-tag">Média</span>
+                            <h3 class="card-title">Documentaire exclusif</h3>
+                            <p class="card-text">
+                                Découvrez le documentaire exclusif sur mon parcours de Miss Kofi Annan et mon travail...
+                            </p>
+                            <div class="post-meta">
+                                <span class="post-date"><i class="far fa-calendar me-1"></i> 5 Déc 2024</span>
+                                <span class="post-read-time"><i class="far fa-clock me-1"></i> 8 min</span>
+                            </div>
+                            <a href="#" class="btn btn-outline-pink mt-3">Voir le docu</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="section-title mb-4">Restez informé</h2>
+                    <p class="lead">Abonnez-vous à notre newsletter pour recevoir nos dernières actualités directement dans votre boîte mail.</p>
+                    <form class="newsletter-form d-flex flex-column flex-md-row gap-3 justify-content-center">
+                        <input type="email" class="form-control" placeholder="Votre adresse email" required>
+                        <button type="submit" class="btn btn-pink">S'abonner</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5>Contact</h5>
+                    <address>
+                        <p><i class="fas fa-map-marker-alt me-2"></i>Taouyah, Conakry, Guinée</p>
+                        <p><i class="fas fa-envelope me-2"></i>contact@hadiatoukaba.com</p>
+                    </address>
+                </div>
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5>Réseaux Sociaux</h5>
+                    <div class="social-icons">
+                        <a href="https://www.tiktok.com/@miss_kofi_2025" class="me-3"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <h5>Liens Rapides</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="actualites.html">Actualités</a></li>
+                        <li><a href="about.html">À Propos</a></li>
+                        <li><a href="video.html">Vidéos</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="mt-4 mb-3">
+            <div class="text-center">
+                <p>&copy; 2025 Hadiatou Kaba. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/video-background.js"></script>
+    <script>
+      // Register service worker
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then(registration => {
+              console.log('SW registered: ', registration);
+            })
+            .catch(registrationError => {
+              console.log('SW registration failed: ', registrationError);
+            });
+        });
+      }
+      
+      // Filter functionality for posts
+      document.querySelectorAll('.filter-btn').forEach(button => {
+        button.addEventListener('click', function() {
+          // Remove active class from all buttons
+          document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.classList.remove('active');
+          });
+          
+          // Add active class to clicked button
+          this.classList.add('active');
+          
+          const filterValue = this.getAttribute('data-filter');
+          const posts = document.querySelectorAll('[data-category]');
+          
+          posts.forEach(post => {
+            if (filterValue === 'all' || post.getAttribute('data-category') === filterValue) {
+              post.style.display = 'block';
+            } else {
+              post.style.display = 'none';
+            }
+          });
+        });
+      });
+    </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Magazine - Hadiatou Kaba</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="stylesheet" href="css/animations.css" rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <noscript>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <link rel="stylesheet" href="css/style.css">
+      <link rel="stylesheet" href="css/animations.css">
+    </noscript>
+</head>
+<body>
+    <!-- Navigation -->
+    <!-- Mobile App Navigation -->
+    <nav class="app-navbar fixed-bottom d-lg-none">
+        <div class="app-nav-container">
+            <a class="nav-item" href="index.html">
+                <i class="fas fa-home nav-icon"></i>
+                <span class="nav-label">Accueil</span>
+            </a>
+            <a class="nav-item active" href="magazine.html">
+                <i class="fas fa-book-open nav-icon"></i>
+                <span class="nav-label">Magazine</span>
+            </a>
+            <a class="nav-item" href="about.html">
+                <i class="fas fa-user nav-icon"></i>
+                <span class="nav-label">À Propos</span>
+            </a>
+            <a class="nav-item" href="video.html">
+                <i class="fas fa-video nav-icon"></i>
+                <span class="nav-label">Vidéos</span>
+            </a>
+        </div>
+    </nav>
+    
+    <!-- Desktop Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top d-none d-lg-block">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Hadiatou Kaba</a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="magazine.html">Magazine</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">À Propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="video.html">Vidéos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section hero-magazine">
+        <!-- To use a video background, place your video file in the 'videos' folder and name it 'hero-magazine.mp4' -->
+        <video autoplay muted loop playsinline preload="metadata" class="hero-video">
+            <source src="videos/hero-magazine.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-slide-down">Mon Magazine</h1>
+            <p class="hero-subtitle animate-slide-up">Découvrez mes moments les plus précieux à travers mon univers</p>
+        </div>
+    </section>
+
+    <!-- Main Video Section -->
+    <section class="video-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 animate-slide-up">Vidéo à la Une</h2>
+            <div class="video-container card animate-fade-in">
+                <div class="ratio ratio-16x9">
+                    <iframe src="https://www.tiktok.com/embed/7503186147250588983" title="Vidéo TikTok principale" allowfullscreen style="width: 100%; height: 500px; border: none;"></iframe>
+                </div>
+                <div class="card-body">
+                    <h3 class="card-title">Ma Dernière Aventure</h3>
+                    <p class="card-text">
+                        Découvrez ma dernière aventure sur TikTok. Un moment spécial 
+                        que j'ai partagé avec mes abonnés.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles/Stories Section -->
+    <section class="articles-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 animate-slide-up">Articles & Stories</h2>
+            <div class="row">
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="article-card card h-100 animate-fade-in delay-1">
+                        <img src="images/article1.jpg" class="card-img-top" alt="Article 1">
+                        <div class="card-body">
+                            <div class="article-date">15 Juin 2024</div>
+                            <h3 class="card-title">Mon Parcours vers le Titre</h3>
+                            <p class="card-text">
+                                Retour sur les moments clés qui m'ont menée à remporter le titre prestigieux 
+                                de Miss Kofi Annan 2024...
+                            </p>
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="article-card card h-100 animate-fade-in delay-2">
+                        <img src="images/article2.jpg" class="card-img-top" alt="Article 2">
+                        <div class="card-body">
+                            <div class="article-date">2 Juin 2024</div>
+                            <h3 class="card-title">Ma Vision de l'Engagement</h3>
+                            <p class="card-text">
+                                En tant qu'ambassadrice, je crois fermement au pouvoir de l'engagement pour 
+                                créer un impact positif dans notre société...
+                            </p>
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="article-card card h-100 animate-fade-in delay-3">
+                        <img src="images/article3.jpg" class="card-img-top" alt="Article 3">
+                        <div class="card-body">
+                            <div class="article-date">20 Mai 2024</div>
+                            <h3 class="card-title">Les Valeurs Kofi Annan</h3>
+                            <p class="card-text">
+                                L'Institut Kofi Annan représente bien plus qu'un lieu d'étude pour moi. 
+                                Il incarne des valeurs essentielles que je porte chaque jour...
+                            </p>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="partners-section py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 animate-slide-up">Mes Partenaires</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-4 text-center mb-4">
+                    <div class="partner-logo animate-fade-in delay-1">
+                        <img src="images/aramex-logo.png" alt="Aramex" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-md-4 text-center mb-4">
+                    <div class="partner-logo animate-fade-in delay-2">
+                        <img src="images/kofi-annan-logo.png" alt="Kofi Annan Institute" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Photo Gallery -->
+    <section class="gallery-section py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 animate-slide-up">Galerie Photo Professionnelle</h2>
+            
+            <!-- Category Filters -->
+            <div class="filters text-center mb-5 animate-fade-in">
+                <button class="filter-btn active" data-filter="all">Tout</button>
+                <button class="filter-btn" data-filter="events">Événements</button>
+                <button class="filter-btn" data-filter="shootings">Shootings</button>
+                <button class="filter-btn" data-filter="meetings">Rencontres</button>
+                <button class="filter-btn" data-filter="aramex">Aramex</button>
+            </div>
+            
+            <!-- Gallery Grid -->
+            <div class="row g-4">
+                <div class="col-md-4 col-sm-6 gallery-item" data-category="events">
+                    <div class="gallery-photo card animate-fade-in">
+                        <img src="images/gallery1.jpg" class="card-img-top" alt="Événement 1">
+                        <div class="photo-overlay">
+                            <div class="overlay-content">
+                                <h5>Soirée de Gala</h5>
+                                <p>Événement</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 gallery-item" data-category="shootings">
+                    <div class="gallery-photo card animate-fade-in delay-1">
+                        <img src="images/gallery2.jpg" class="card-img-top" alt="Shooting 1">
+                        <div class="photo-overlay">
+                            <div class="overlay-content">
+                                <h5>Shooting Mode</h5>
+                                <p>Printemps 2024</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 gallery-item" data-category="meetings">
+                    <div class="gallery-photo card animate-fade-in delay-2">
+                        <img src="images/gallery3.jpg" class="card-img-top" alt="Rencontre 1">
+                        <div class="photo-overlay">
+                            <div class="overlay-content">
+                                <h5>Rencontre Presse</h5>
+                                <p>Aramex Partnership</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 gallery-item" data-category="aramex">
+                    <div class="gallery-photo card animate-fade-in delay-3">
+                        <img src="images/gallery4.jpg" class="card-img-top" alt="Aramex 1">
+                        <div class="photo-overlay">
+                            <div class="overlay-content">
+                                <h5>Lancement Campagne</h5>
+                                <p>Aramex Guinée</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 gallery-item" data-category="events">
+                    <div class="gallery-photo card animate-fade-in delay-4">
+                        <img src="images/gallery5.jpg" class="card-img-top" alt="Événement 2">
+                        <div class="photo-overlay">
+                            <div class="overlay-content">
+                                <h5>Cérémonie Miss Kofi Annan</h5>
+                                <p>Élection 2024</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 gallery-item" data-category="shootings">
+                    <div class="gallery-photo card animate-fade-in delay-5">
+                        <img src="images/gallery6.jpg" class="card-img-top" alt="Shooting 2">
+                        <div class="photo-overlay">
+                            <div class="overlay-content">
+                                <h5>Shooting Été</h5>
+                                <p>Plage de Taouyah</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-sm-6 gallery-item" data-category="meetings">
+                    <div class="gallery-photo card animate-fade-in delay-6">
+                        <img src="images/gallery7.jpg" class="card-img-top" alt="Rencontre 2">
+                        <div class="photo-overlay">
+                            <div class="overlay-content">
+                                <h5>Dîner de Bienfaisance</h5>
+                                <p>Fondation Kofi Annan</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+               
+                <div class="col-md-4 col-sm-6 gallery-item" data-category="events">
+                    <div class="gallery-photo card animate-fade-in delay-8">
+                        <img src="images/gallery9.jpg" class="card-img-top" alt="Événement 3">
+                        <div class="photo-overlay">
+                            <div class="overlay-content">
+                                <h5>Festival Culturel</h5>
+                                <p>Journée Traditionnelle</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5>Contact</h5>
+                    <address>
+                        <p><i class="fas fa-map-marker-alt me-2"></i>Taouyah, Conakry, Guinée</p>
+                        <p><i class="fas fa-envelope me-2"></i>contact@hadiatoukaba.com</p>
+                    </address>
+                </div>
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5>Réseaux Sociaux</h5>
+                    <div class="social-icons">
+                        <a href="https://www.tiktok.com/@miss_kofi_2025" class="me-3"><i class="fab fa-tiktok"></i></a>
+                    
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <h5>Liens Rapides</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="magazine.html">Magazine</a></li>
+                        <li><a href="about.html">À Propos</a></li>
+                        <li> <a href="video.html"> video</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="mt-4 mb-3">
+            <div class="text-center">
+                <p>&copy; 2026 Hadiatou Kaba. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/video-background.js"></script>
+    <script>
+      // Register service worker
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then(registration => {
+              console.log('SW registered: ', registration);
+            })
+            .catch(registrationError => {
+              console.log('SW registration failed: ', registrationError);
+            });
+        });
+      }
+    </script>
+</body>
+</html>

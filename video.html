@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vidéos - Hadiatou Kaba</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Lotus icon favicon (Flaticon / Freepik) -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <script async src="https://www.tiktok.com/embed.js"></script>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="61493e33-c37a-418d-8317-effef8c1e0d4"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container">
+            <div class="navbar-nav ms-auto d-none d-lg-flex">
+                <a class="nav-link" href="index.html">Accueil</a>
+                <a class="nav-link" href="actualites.html">Actualités</a>
+                <a class="nav-link" href="mon-histoire.html">Mon Histoire</a>
+                <a class="nav-link active" href="contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile App Navigation -->
+    <nav class="app-navbar fixed-bottom d-lg-none">
+        <div class="app-nav-container">
+            <a class="nav-item" href="index.html">
+                <i class="fas fa-home nav-icon"></i>
+                <span class="nav-label">Accueil</span>
+            </a>
+            <a class="nav-item" href="actualites.html">
+                <i class="fas fa-newspaper nav-icon"></i>
+                <span class="nav-label">Actualités</span>
+            </a>
+            <a class="nav-item" href="mon-histoire.html">
+                <i class="fas fa-user nav-icon"></i>
+                <span class="nav-label">À Propos</span>
+            </a>
+            <a class="nav-item" href="contact.html">
+                <i class="fas fa-envelope nav-icon"></i>
+                <span class="nav-label">Contact</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Video Background -->
+    <section class="hero-section hero-video-page">
+        <!-- To use a video background, place your video file in the 'videos' folder and name it 'hero-video-page.mp4' -->
+        <video autoplay muted loop playsinline preload="metadata" class="hero-video">
+            <source src="videos/hero-video-page.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-slide-down">Ma Collection Vidéo</h1>
+            <p class="hero-subtitle animate-slide-up">Découvrez mes moments les plus précieux à travers mes vidéos</p>
+            <div class="hero-buttons">
+                <a href="#featured-videos" class="btn btn-primary me-3 animate-fade-in">Voir les vidéos</a>
+                <a href="#social" class="btn btn-outline-light animate-fade-in delay-1">Me suivre</a>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- Video Categories Section -->
+    <section class="video-categories-section py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 animate-slide-up">Catégories de Vidéos</h2>
+            <div class="row">
+                <!-- Category 1 -->
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="category-card card text-center h-100 animate-fade-in delay-1">
+                        <div class="card-body">
+                            <div class="category-icon mb-3">
+                                <i class="fas fa-crown icon-pink"></i>
+                            </div>
+                            <h3 class="card-title">Miss Kofi Annan</h3>
+                            <p class="card-text">
+                                Moments marquants de mon parcours en tant que Miss Kofi Annan 2024.
+                            </p>
+                            
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Category 2 -->
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="category-card card text-center h-100 animate-fade-in delay-2">
+                        <div class="card-body">
+                            <div class="category-icon mb-3">
+                                <i class="fas fa-handshake icon-pink"></i>
+                            </div>
+                            <h3 class="card-title">Aramex</h3>
+                            <p class="card-text">
+                                Mes collaborations et événements en tant qu'ambassadrice Aramex.
+                            </p>
+                            
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Category 3 -->
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="category-card card text-center h-100 animate-fade-in delay-3">
+                        <div class="card-body">
+                            <div class="category-icon mb-3">
+                                <i class="fas fa-graduation-cap icon-pink"></i>
+                            </div>
+                            <h3 class="card-title">Étudiante</h3>
+                            <p class="card-text">
+                                Ma vie d'étudiante à l'Institut Kofi Annan à Conakry.
+                            </p>
+                            
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Category 4 -->
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="category-card card text-center h-100 animate-fade-in delay-4">
+                        <div class="card-body">
+                            <div class="category-icon mb-3">
+                                <i class="fas fa-camera icon-pink"></i>
+                            </div>
+                            <h3 class="card-title">Mode & Beauté</h3>
+                            <p class="card-text">
+                                Mes looks, conseils de beauté et tendances mode favorites.
+                            </p>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Uploads Section -->
+    <section class="latest-uploads-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 animate-slide-up">Derniers Ajouts</h2>
+            <div class="row">
+                <!-- Video Item -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="upload-card card animate-fade-in">
+                        <div class="ratio ratio-16x9">
+                            <video controls class="w-100 h-100">
+                                <source src="videos/latest-video1.mp4" type="video/mp4">
+                                Votre navigateur ne supporte pas la lecture de vidéos.
+                            </video>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">preparation pour mon shooting</h5>
+                            <p class="card-text">un shooting dans la rue en traversant .</p>
+                            <div class="upload-meta">
+                                <small class="text-muted">Il y a 2 jours</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Video Item -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="upload-card card animate-fade-in delay-1">
+                        <div class="ratio ratio-16x9">
+                            <video controls class="w-100 h-100">
+                                <source src="videos/latest-video2.mp4" type="video/mp4">
+                                Votre navigateur ne supporte pas la lecture de vidéos.
+                            </video>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Mon Look du Jour</h5>
+                            <p class="card-text">Découvrez mon look préféré pour les journées avec ma copine .</p>
+                            <div class="upload-meta">
+                                <small class="text-muted">Il y a 1 semaine</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Video Item -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="upload-card card animate-fade-in delay-2">
+                        <div class="ratio ratio-16x9">
+                            <video controls class="w-100 h-100">
+                                <source src="videos/latest-video3.mp4" type="video/mp4">
+                                Votre navigateur ne supporte pas la lecture de vidéos.
+                            </video>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">Moments en Famille</h5>
+                            <p class="card-text">Hadiatou la grande sœur joue avec son petit frère dans ces moments précieux en famille.</p>
+                            <div class="upload-meta">
+                                <small class="text-muted">Il y a 2 semaines</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Local Videos Section -->
+    <section class="local-videos-section py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5 animate-slide-up">Mes Vidéos Locales</h2>
+            <div class="row">
+                <!-- Local Video 1 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="video-card card h-100 animate-fade-in delay-1">
+                        <div class="ratio ratio-16x9">
+                            <video controls class="w-100 h-100">
+                                <source src="videos/local-video1.mp4" type="video/mp4">
+                                Votre navigateur ne supporte pas la lecture de vidéos.
+                            </video>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Ma Première video au bord de la mer.</Video></h3>
+                            <p class="card-text">
+                                Une vidéo personnelle prise au bord de la  mer sur mon site.
+                            </p>
+                            <div class="video-meta">
+                                <span><i class="far fa-clock"></i> 2:45</span>
+                                <span><i class="far fa-calendar"></i> 12 déc 2025</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Local Video 2 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="video-card card h-100 animate-fade-in delay-2">
+                        <div class="ratio ratio-16x9">
+                            <video controls class="w-100 h-100">
+                                <source src="videos/local-video2.mp4" type="video/mp4">
+                                Votre navigateur ne supporte pas la lecture de vidéos.
+                            </video>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">la video de mon shooting</h3>
+                            <p class="card-text">
+                              mon photographe c'est le meilleur .
+                            </p>
+                            <div class="video-meta">
+                                <span><i class="far fa-clock"></i> 3:20</span>
+                                <span><i class="far fa-calendar"></i> 10 déc 2025</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Local Video 3 -->
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="video-card card h-100 animate-fade-in delay-3">
+                        <div class="ratio ratio-16x9">
+                            <video controls class="w-100 h-100">
+                                <source src="videos/local-video3.mp4" type="video/mp4">
+                                Votre navigateur ne supporte pas la lecture de vidéos.
+                            </video>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">le jour de la finale </h3>
+                            <p class="card-text">
+                                c'etait lors de la finale de miss kofi .
+                            </p>
+                            <div class="video-meta">
+                                <span><i class="far fa-clock"></i> 1:55</span>
+                                <span><i class="far fa-calendar"></i> 8 déc 2025</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="section-title mb-4 animate-slide-up">Restez Connecté</h2>
+                    <p class="mb-4 animate-fade-in">Abonnez-vous à ma newsletter pour recevoir mes dernières vidéos et actualités directement dans votre boîte mail.</p>
+                    <form class="newsletter-form animate-fade-in delay-1">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Votre adresse email" required>
+                            <button class="btn btn-primary" type="submit">S'abonner</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5>Hadiatou Kaba</h5>
+                    <p>Miss Kofi Annan 2024 | Ambassadrice Aramex | Étudiante en Communication</p>
+                </div>
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5>Réseaux Sociaux</h5>
+                    <div class="social-icons">
+                        <a href="https://www.tiktok.com/@miss_kofi_2025" class="me-3"><i class="fab fa-tiktok"></i></a>
+                        
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <h5>Liens Rapides</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="actualites.html">Actualités</a></li>
+                        <li><a href="mon-histoire.html">Mon Histoire</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="mt-4 mb-3">
+            <div class="text-center">
+                <p>&copy; 2025 Hadiatou Kaba. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/video-background.js"></script>
+    <script>
+      // Register service worker
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then(registration => {
+              console.log('SW registered: ', registration);
+            })
+            .catch(registrationError => {
+              console.log('SW registration failed: ', registrationError);
+            });
+        });
+      }
+    </script>
+
+    <script>
+      // Initialize video lightbox
+      document.addEventListener('DOMContentLoaded', function() {
+        if (typeof initVideoLightbox === 'function') {
+          initVideoLightbox();
+        }
+      });
+    </script>
+
+    <!-- Video Lightbox -->
+    <div class="video-lightbox" id="videoLightbox">
+        <span class="video-lightbox-close" id="closeLightbox">&times;</span>
+        <div class="video-lightbox-content">
+            <video id="lightboxVideo" controls>
+                <source src="" type="video/mp4">
+                Votre navigateur ne supporte pas la lecture de vidéos.
+            </video>
+        </div>
+    </div>
+</body>
+</html>
