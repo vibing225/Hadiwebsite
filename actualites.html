@@ -218,7 +218,9 @@
     </footer>
 
     <!-- Dynamic Posts Script -->
+    <script src="js/config.php"></script>
     <script src="js/dynamic-posts.js"></script>
+    <script src="js/dynamic-carousel.js"></script>
     
     <!-- Partners Loading -->
     <script>
@@ -230,7 +232,10 @@
           return;
         }
         
-        const apiUrl = '/Miss/api/partners.php';
+        // Use APP_CONFIG for dynamic API path
+        const apiUrl = typeof APP_CONFIG !== 'undefined' 
+            ? APP_CONFIG.apiPath + '/partners.php' 
+            : '/api/partners.php';
         
         fetch(apiUrl)
           .then(response => response.json())

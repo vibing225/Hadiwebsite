@@ -14,7 +14,10 @@ function loadPartners() {
     
     console.log('[Partners] Loading partners from API...');
     
-    const apiUrl = '/Miss/api/partners.php';
+    // Use APP_CONFIG for dynamic API path
+    const apiUrl = typeof APP_CONFIG !== 'undefined' 
+        ? APP_CONFIG.apiPath + '/partners.php' 
+        : '/api/partners.php';
     
     fetch(apiUrl)
         .then(response => {

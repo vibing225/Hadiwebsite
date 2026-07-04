@@ -1,6 +1,7 @@
 <?php
 header('Content-Type: application/json');
 require_once '../config/database.php';
+require_once '../config/config.php';
 
 try {
     $database = new Database();
@@ -10,11 +11,10 @@ try {
     $stmt = $db->query("SELECT * FROM partners WHERE is_active = 1 ORDER BY display_order ASC, created_at DESC");
     $partners = $stmt->fetchAll(PDO::FETCH_ASSOC);
     
-    // Add full URL to logo path
+    // Add full URL to logo path using BASE_URL from config
     foreach ($partners as &$partner) {
         if ($partner['logo']) {
-            $scheme = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? 'https' : 'http';
-            $partner['logo_url'] = $scheme . '://' . $_SERVER['HTTP_HOST'] . '/' . $partner['logo'];
+            $partner['logo_url'] = BASE_URL . '/' . $partner['logo'];
         } else {
             $partner['logo_url'] = null;
         }

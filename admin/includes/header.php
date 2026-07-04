@@ -55,7 +55,7 @@ if (!isset($_SESSION['created'])) {
             padding: 20px 0;
             position: fixed;
             height: 100vh;
-            overflow-y: auto;
+            overflow-y: hidden;
         }
         .sidebar-brand {
             text-align: center;

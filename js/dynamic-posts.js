@@ -2,8 +2,12 @@ document.addEventListener('DOMContentLoaded', function() {
     const postsContainer = document.getElementById('dynamic-posts-container');
     if (!postsContainer) return;
     
-    // Use a relative URL so it works both locally (/Miss/...) and online (/)
-    fetch('api/posts.php')
+    // Use APP_CONFIG for dynamic API path
+    const apiUrl = typeof APP_CONFIG !== 'undefined' 
+        ? APP_CONFIG.apiPath + '/posts.php' 
+        : '/api/posts.php';
+    
+    fetch(apiUrl)
         .then(response => response.json())
         .then(data => {
             if (data.success && data.posts.length > 0) {

@@ -3,6 +3,7 @@ header('Content-Type: application/json');
 header('Access-Control-Allow-Origin: *');
 
 require_once '../config/database.php';
+require_once '../config/config.php';
 
 try {
     $database = new Database();
@@ -33,7 +34,7 @@ try {
             'title' => $post['title'],
             'excerpt' => $post['excerpt'],
             'content' => $post['content'],
-            'featured_image' => $post['featured_image'] ? '/' . $post['featured_image'] : null,
+            'featured_image' => $post['featured_image'] ? BASE_URL . '/' . $post['featured_image'] : null,
             'category' => $post['category_name'],
             'author' => trim($post['first_name'] . ' ' . $post['last_name']) ?: $post['first_name'] ?: 'Admin',
             'date' => date('d F Y', strtotime($post['created_at'])),

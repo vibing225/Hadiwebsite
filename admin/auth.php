@@ -28,9 +28,10 @@ function validate_username($username) {
 /**
  * Web path to the admin folder (e.g. /admin or /Miss/admin).
  * Used so redirects and links work from admin/ subfolders when deployed online.
+ * Now uses centralized configuration from config.php
  */
 function admin_base_path() {
-    return '/admin';
+    return ADMIN_PATH;
 }
 
 /**

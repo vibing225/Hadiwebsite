@@ -75,6 +75,13 @@ $isAdminUser = isset($_SESSION['role']) && $_SESSION['role'] === 'admin';
             </a>
         <?php endif; ?>
 
+        <?php if ($isAdminUser): ?>
+            <a href="<?php echo $adminBase; ?>/carousel/index.php"
+               class="<?php echo (strpos($_SERVER['SCRIPT_NAME'], '/carousel/') !== false) ? 'active' : ''; ?>">
+                <i class="fas fa-images me-2"></i>Galerie Carousel
+            </a>
+        <?php endif; ?>
+
         <hr>
 
         <a href="<?php echo $adminBase; ?>/logout.php">
